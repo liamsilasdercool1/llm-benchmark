@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="640" viewBox="0 0 1100 640" font-family="DejaVu Sans, Liberation Sans, sans-serif">
+<rect x="0.0" y="0.0" width="1100.0" height="640.0" fill="#ffffff" stroke="#ffffff" stroke-width="0" rx="0"/>
+<text x="550.0" y="35.0" font-size="18" text-anchor="middle" fill="#111" font-weight="bold">Qualität nach Schwierigkeit</text>
+<text x="18.0" y="320.0" font-size="13" text-anchor="middle" fill="#333" font-weight="normal" transform="rotate(-90.0 18.0 320.0)">Qualität (%)</text>
+<line x1="90.0" y1="490.0" x2="1060.0" y2="490.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="82.0" y="494.0" font-size="10" text-anchor="end" fill="#555" font-weight="normal">0</text>
+<line x1="90.0" y1="406.0" x2="1060.0" y2="406.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="82.0" y="410.0" font-size="10" text-anchor="end" fill="#555" font-weight="normal">14</text>
+<line x1="90.0" y1="322.0" x2="1060.0" y2="322.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="82.0" y="326.0" font-size="10" text-anchor="end" fill="#555" font-weight="normal">29</text>
+<line x1="90.0" y1="238.0" x2="1060.0" y2="238.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="82.0" y="242.0" font-size="10" text-anchor="end" fill="#555" font-weight="normal">43</text>
+<line x1="90.0" y1="154.0" x2="1060.0" y2="154.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="82.0" y="158.0" font-size="10" text-anchor="end" fill="#555" font-weight="normal">58</text>
+<line x1="90.0" y1="70.0" x2="1060.0" y2="70.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="82.0" y="74.0" font-size="10" text-anchor="end" fill="#555" font-weight="normal">72</text>
+<line x1="90.0" y1="490.0" x2="1060.0" y2="490.0" stroke="#333" stroke-width="1"/>
+<line x1="90.0" y1="70.0" x2="90.0" y2="490.0" stroke="#333" stroke-width="1"/>
+<rect x="145.0" y="184.4" width="71.1" height="305.6" fill="#4C78A8" stroke="#ffffff" stroke-width="1" rx="3"/>
+<text x="180.5" y="181.4" font-size="8" text-anchor="middle" fill="#333" font-weight="normal">52</text>
+<rect x="468.3" y="156.7" width="71.1" height="333.3" fill="#4C78A8" stroke="#ffffff" stroke-width="1" rx="3"/>
+<text x="503.9" y="153.7" font-size="8" text-anchor="middle" fill="#333" font-weight="normal">57</text>
+<rect x="791.6" y="323.3" width="71.1" height="166.7" fill="#4C78A8" stroke="#ffffff" stroke-width="1" rx="3"/>
+<text x="827.2" y="320.3" font-size="8" text-anchor="middle" fill="#333" font-weight="normal">29</text>
+<rect x="216.1" y="156.7" width="71.1" height="333.3" fill="#F58518" stroke="#ffffff" stroke-width="1" rx="3"/>
+<text x="251.7" y="153.7" font-size="8" text-anchor="middle" fill="#333" font-weight="normal">57</text>
+<rect x="539.4" y="198.3" width="71.1" height="291.7" fill="#F58518" stroke="#ffffff" stroke-width="1" rx="3"/>
+<text x="575.0" y="195.3" font-size="8" text-anchor="middle" fill="#333" font-weight="normal">50</text>
+<rect x="862.8" y="365.0" width="71.1" height="125.0" fill="#F58518" stroke="#ffffff" stroke-width="1" rx="3"/>
+<text x="898.3" y="362.0" font-size="8" text-anchor="middle" fill="#333" font-weight="normal">21</text>
+<rect x="287.2" y="184.4" width="71.1" height="305.6" fill="#54A24B" stroke="#ffffff" stroke-width="1" rx="3"/>
+<text x="322.8" y="181.4" font-size="8" text-anchor="middle" fill="#333" font-weight="normal">52</text>
+<rect x="610.6" y="115.0" width="71.1" height="375.0" fill="#54A24B" stroke="#ffffff" stroke-width="1" rx="3"/>
+<text x="646.1" y="112.0" font-size="8" text-anchor="middle" fill="#333" font-weight="normal">64</text>
+<rect x="933.9" y="323.3" width="71.1" height="166.7" fill="#54A24B" stroke="#ffffff" stroke-width="1" rx="3"/>
+<text x="969.5" y="320.3" font-size="8" text-anchor="middle" fill="#333" font-weight="normal">29</text>
+<text x="251.7" y="504.0" font-size="10" text-anchor="end" fill="#333" font-weight="normal" transform="rotate(-35.0 251.7 504.0)">Leicht</text>
+<text x="575.0" y="504.0" font-size="10" text-anchor="end" fill="#333" font-weight="normal" transform="rotate(-35.0 575.0 504.0)">Mittel</text>
+<text x="898.3" y="504.0" font-size="10" text-anchor="end" fill="#333" font-weight="normal" transform="rotate(-35.0 898.3 504.0)">Extrem hart</text>
+<rect x="90.0" y="590.0" width="16.0" height="16.0" fill="#4C78A8" stroke="#ffffff" stroke-width="1" rx="3"/>
+<text x="112.0" y="603.0" font-size="11" text-anchor="start" fill="#333" font-weight="normal">Normal (Basis)</text>
+<rect x="270.0" y="590.0" width="16.0" height="16.0" fill="#F58518" stroke="#ffffff" stroke-width="1" rx="3"/>
+<text x="292.0" y="603.0" font-size="11" text-anchor="start" fill="#333" font-weight="normal">Übertaktet</text>
+<rect x="450.0" y="590.0" width="16.0" height="16.0" fill="#54A24B" stroke="#ffffff" stroke-width="1" rx="3"/>
+<text x="472.0" y="603.0" font-size="11" text-anchor="start" fill="#333" font-weight="normal">Untertaktet</text>
+</svg>

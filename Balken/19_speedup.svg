@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="640" viewBox="0 0 1100 640" font-family="DejaVu Sans, Liberation Sans, sans-serif">
+<rect x="0.0" y="0.0" width="1100.0" height="640.0" fill="#ffffff" stroke="#ffffff" stroke-width="0" rx="0"/>
+<text x="550.0" y="35.0" font-size="18" text-anchor="middle" fill="#111" font-weight="bold">Änderung des Durchsatzes ggü. Normal</text>
+<text x="18.0" y="320.0" font-size="13" text-anchor="middle" fill="#333" font-weight="normal" transform="rotate(-90.0 18.0 320.0)">Änderung (%)</text>
+<line x1="90.0" y1="490.0" x2="1060.0" y2="490.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="82.0" y="494.0" font-size="10" text-anchor="end" fill="#555" font-weight="normal">-19</text>
+<line x1="90.0" y1="406.0" x2="1060.0" y2="406.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="82.0" y="410.0" font-size="10" text-anchor="end" fill="#555" font-weight="normal">-11</text>
+<line x1="90.0" y1="322.0" x2="1060.0" y2="322.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="82.0" y="326.0" font-size="10" text-anchor="end" fill="#555" font-weight="normal">-3.7</text>
+<line x1="90.0" y1="238.0" x2="1060.0" y2="238.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="82.0" y="242.0" font-size="10" text-anchor="end" fill="#555" font-weight="normal">3.7</text>
+<line x1="90.0" y1="154.0" x2="1060.0" y2="154.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="82.0" y="158.0" font-size="10" text-anchor="end" fill="#555" font-weight="normal">11</text>
+<line x1="90.0" y1="70.0" x2="1060.0" y2="70.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="82.0" y="74.0" font-size="10" text-anchor="end" fill="#555" font-weight="normal">19</text>
+<line x1="90.0" y1="490.0" x2="1060.0" y2="490.0" stroke="#333" stroke-width="1"/>
+<line x1="90.0" y1="70.0" x2="90.0" y2="490.0" stroke="#333" stroke-width="1"/>
+<rect x="114.9" y="327.4" width="44.3" height="162.6" fill="#F58518" stroke="#ffffff" stroke-width="1" rx="3"/>
+<text x="137.1" y="324.4" font-size="8" text-anchor="middle" fill="#333" font-weight="normal">-4.2</text>
+<rect x="253.5" y="272.1" width="44.3" height="217.9" fill="#F58518" stroke="#ffffff" stroke-width="1" rx="3"/>
+<text x="275.7" y="269.1" font-size="8" text-anchor="middle" fill="#333" font-weight="normal">0.7</text>
+<rect x="392.1" y="436.5" width="44.3" height="53.5" fill="#F58518" stroke="#ffffff" stroke-width="1" rx="3"/>
+<text x="414.3" y="433.5" font-size="8" text-anchor="middle" fill="#333" font-weight="normal">-13.9</text>
+<rect x="530.7" y="266.2" width="44.3" height="223.8" fill="#F58518" stroke="#ffffff" stroke-width="1" rx="3"/>
+<text x="552.8" y="263.2" font-size="8" text-anchor="middle" fill="#333" font-weight="normal">1.2</text>
+<rect x="669.2" y="421.2" width="44.3" height="68.8" fill="#F58518" stroke="#ffffff" stroke-width="1" rx="3"/>
+<text x="691.4" y="418.2" font-size="8" text-anchor="middle" fill="#333" font-weight="normal">-12.5</text>
+<rect x="807.8" y="283.0" width="44.3" height="207.0" fill="#F58518" stroke="#ffffff" stroke-width="1" rx="3"/>
+<text x="830.0" y="280.0" font-size="8" text-anchor="middle" fill="#333" font-weight="normal">-0.3</text>
+<rect x="946.4" y="349.0" width="44.3" height="141.0" fill="#F58518" stroke="#ffffff" stroke-width="1" rx="3"/>
+<text x="968.5" y="346.0" font-size="8" text-anchor="middle" fill="#333" font-weight="normal">-6.1</text>
+<rect x="159.3" y="320.3" width="44.3" height="169.7" fill="#54A24B" stroke="#ffffff" stroke-width="1" rx="3"/>
+<text x="181.5" y="317.3" font-size="8" text-anchor="middle" fill="#333" font-weight="normal">-3.6</text>
+<rect x="297.9" y="464.5" width="44.3" height="25.5" fill="#54A24B" stroke="#ffffff" stroke-width="1" rx="3"/>
+<text x="320.0" y="461.5" font-size="8" text-anchor="middle" fill="#333" font-weight="normal">-16.3</text>
+<rect x="436.4" y="467.5" width="44.3" height="22.5" fill="#54A24B" stroke="#ffffff" stroke-width="1" rx="3"/>
+<text x="458.6" y="464.5" font-size="8" text-anchor="middle" fill="#333" font-weight="normal">-16.6</text>
+<rect x="575.0" y="426.2" width="44.3" height="63.8" fill="#54A24B" stroke="#ffffff" stroke-width="1" rx="3"/>
+<text x="597.2" y="423.2" font-size="8" text-anchor="middle" fill="#333" font-weight="normal">-12.9</text>
+<rect x="713.6" y="428.2" width="44.3" height="61.8" fill="#54A24B" stroke="#ffffff" stroke-width="1" rx="3"/>
+<text x="735.7" y="425.2" font-size="8" text-anchor="middle" fill="#333" font-weight="normal">-13.1</text>
+<rect x="852.1" y="388.3" width="44.3" height="101.7" fill="#54A24B" stroke="#ffffff" stroke-width="1" rx="3"/>
+<text x="874.3" y="385.3" font-size="8" text-anchor="middle" fill="#333" font-weight="normal">-9.6</text>
+<rect x="990.7" y="392.4" width="44.3" height="97.6" fill="#54A24B" stroke="#ffffff" stroke-width="1" rx="3"/>
+<text x="1012.9" y="389.4" font-size="8" text-anchor="middle" fill="#333" font-weight="normal">-10.0</text>
+<text x="159.3" y="504.0" font-size="10" text-anchor="end" fill="#333" font-weight="normal" transform="rotate(-35.0 159.3 504.0)">Qwen3 0.6B</text>
+<text x="297.9" y="504.0" font-size="10" text-anchor="end" fill="#333" font-weight="normal" transform="rotate(-35.0 297.9 504.0)">SmolLM2 1.7B</text>
+<text x="436.4" y="504.0" font-size="10" text-anchor="end" fill="#333" font-weight="normal" transform="rotate(-35.0 436.4 504.0)">Qwen2.5 1.5B</text>
+<text x="575.0" y="504.0" font-size="10" text-anchor="end" fill="#333" font-weight="normal" transform="rotate(-35.0 575.0 504.0)">Llama 3.2 3B</text>
+<text x="713.6" y="504.0" font-size="10" text-anchor="end" fill="#333" font-weight="normal" transform="rotate(-35.0 713.6 504.0)">Phi-4 mini</text>
+<text x="852.1" y="504.0" font-size="10" text-anchor="end" fill="#333" font-weight="normal" transform="rotate(-35.0 852.1 504.0)">Qwen2.5 7B</text>
+<text x="990.7" y="504.0" font-size="10" text-anchor="end" fill="#333" font-weight="normal" transform="rotate(-35.0 990.7 504.0)">Gemma2 9B</text>
+<rect x="90.0" y="590.0" width="16.0" height="16.0" fill="#F58518" stroke="#ffffff" stroke-width="1" rx="3"/>
+<text x="112.0" y="603.0" font-size="11" text-anchor="start" fill="#333" font-weight="normal">Übertaktet</text>
+<rect x="270.0" y="590.0" width="16.0" height="16.0" fill="#54A24B" stroke="#ffffff" stroke-width="1" rx="3"/>
+<text x="292.0" y="603.0" font-size="11" text-anchor="start" fill="#333" font-weight="normal">Untertaktet</text>
+</svg>

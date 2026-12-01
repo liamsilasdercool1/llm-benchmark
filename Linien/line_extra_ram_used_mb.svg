@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600" font-family="DejaVu Sans, Liberation Sans, sans-serif">
+<rect x="0.0" y="0.0" width="1000.0" height="600.0" fill="#ffffff" stroke="#ffffff" stroke-width="0" rx="0"/>
+<text x="500.0" y="35.0" font-size="18" text-anchor="middle" fill="#111" font-weight="bold">RAM (MB)</text>
+<text x="500.0" y="585.0" font-size="13" text-anchor="middle" fill="#333" font-weight="normal">Modell</text>
+<text x="18.0" y="300.0" font-size="13" text-anchor="middle" fill="#333" font-weight="normal" transform="rotate(-90.0 18.0 300.0)">MB</text>
+<line x1="80.0" y1="500.0" x2="960.0" y2="500.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="72.0" y="504.0" font-size="9" text-anchor="end" fill="#555" font-weight="normal">1558</text>
+<line x1="80.0" y1="414.0" x2="960.0" y2="414.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="72.0" y="418.0" font-size="9" text-anchor="end" fill="#555" font-weight="normal">1900</text>
+<line x1="80.0" y1="328.0" x2="960.0" y2="328.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="72.0" y="332.0" font-size="9" text-anchor="end" fill="#555" font-weight="normal">2242</text>
+<line x1="80.0" y1="242.0" x2="960.0" y2="242.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="72.0" y="246.0" font-size="9" text-anchor="end" fill="#555" font-weight="normal">2584</text>
+<line x1="80.0" y1="156.0" x2="960.0" y2="156.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="72.0" y="160.0" font-size="9" text-anchor="end" fill="#555" font-weight="normal">2926</text>
+<line x1="80.0" y1="70.0" x2="960.0" y2="70.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="72.0" y="74.0" font-size="9" text-anchor="end" fill="#555" font-weight="normal">3268</text>
+<line x1="80.0" y1="500.0" x2="960.0" y2="500.0" stroke="#333" stroke-width="1"/>
+<line x1="80.0" y1="70.0" x2="80.0" y2="500.0" stroke="#333" stroke-width="1"/>
+<line x1="80.0" y1="500.0" x2="80.0" y2="505.0" stroke="#333" stroke-width="1"/>
+<text x="80.0" y="520.0" font-size="9" text-anchor="middle" fill="#333" font-weight="normal" transform="rotate(-30.0 80.0 520.0)">Qwen3 0.6B</text>
+<line x1="226.7" y1="500.0" x2="226.7" y2="505.0" stroke="#333" stroke-width="1"/>
+<text x="226.7" y="520.0" font-size="9" text-anchor="middle" fill="#333" font-weight="normal" transform="rotate(-30.0 226.7 520.0)">SmolLM2 1.7B</text>
+<line x1="373.3" y1="500.0" x2="373.3" y2="505.0" stroke="#333" stroke-width="1"/>
+<text x="373.3" y="520.0" font-size="9" text-anchor="middle" fill="#333" font-weight="normal" transform="rotate(-30.0 373.3 520.0)">Qwen2.5 1.5B</text>
+<line x1="520.0" y1="500.0" x2="520.0" y2="505.0" stroke="#333" stroke-width="1"/>
+<text x="520.0" y="520.0" font-size="9" text-anchor="middle" fill="#333" font-weight="normal" transform="rotate(-30.0 520.0 520.0)">Llama 3.2 3B</text>
+<line x1="666.7" y1="500.0" x2="666.7" y2="505.0" stroke="#333" stroke-width="1"/>
+<text x="666.7" y="520.0" font-size="9" text-anchor="middle" fill="#333" font-weight="normal" transform="rotate(-30.0 666.7 520.0)">Phi-4 mini</text>
+<line x1="813.3" y1="500.0" x2="813.3" y2="505.0" stroke="#333" stroke-width="1"/>
+<text x="813.3" y="520.0" font-size="9" text-anchor="middle" fill="#333" font-weight="normal" transform="rotate(-30.0 813.3 520.0)">Qwen2.5 7B</text>
+<line x1="960.0" y1="500.0" x2="960.0" y2="505.0" stroke="#333" stroke-width="1"/>
+<text x="960.0" y="520.0" font-size="9" text-anchor="middle" fill="#333" font-weight="normal" transform="rotate(-30.0 960.0 520.0)">Gemma2 9B</text>
+<line x1="80.0" y1="105.8" x2="226.7" y2="297.4" stroke="#4C78A8" stroke-width="2"/>
+<line x1="226.7" y1="297.4" x2="373.3" y2="110.1" stroke="#4C78A8" stroke-width="2"/>
+<line x1="373.3" y1="110.1" x2="520.0" y2="111.7" stroke="#4C78A8" stroke-width="2"/>
+<line x1="520.0" y1="111.7" x2="666.7" y2="111.7" stroke="#4C78A8" stroke-width="2"/>
+<line x1="666.7" y1="111.7" x2="813.3" y2="194.5" stroke="#4C78A8" stroke-width="2"/>
+<line x1="813.3" y1="194.5" x2="960.0" y2="114.1" stroke="#4C78A8" stroke-width="2"/>
+<circle cx="80.0" cy="105.8" r="4.0" fill="#4C78A8" stroke="#fff" stroke-width="1"/>
+<circle cx="226.7" cy="297.4" r="4.0" fill="#4C78A8" stroke="#fff" stroke-width="1"/>
+<circle cx="373.3" cy="110.1" r="4.0" fill="#4C78A8" stroke="#fff" stroke-width="1"/>
+<circle cx="520.0" cy="111.7" r="4.0" fill="#4C78A8" stroke="#fff" stroke-width="1"/>
+<circle cx="666.7" cy="111.7" r="4.0" fill="#4C78A8" stroke="#fff" stroke-width="1"/>
+<circle cx="813.3" cy="194.5" r="4.0" fill="#4C78A8" stroke="#fff" stroke-width="1"/>
+<circle cx="960.0" cy="114.1" r="4.0" fill="#4C78A8" stroke="#fff" stroke-width="1"/>
+<line x1="80.0" y1="383.6" x2="226.7" y2="250.9" stroke="#F58518" stroke-width="2"/>
+<line x1="226.7" y1="250.9" x2="373.3" y2="305.5" stroke="#F58518" stroke-width="2"/>
+<line x1="373.3" y1="305.5" x2="520.0" y2="348.9" stroke="#F58518" stroke-width="2"/>
+<line x1="520.0" y1="348.9" x2="666.7" y2="370.7" stroke="#F58518" stroke-width="2"/>
+<line x1="666.7" y1="370.7" x2="813.3" y2="273.2" stroke="#F58518" stroke-width="2"/>
+<line x1="813.3" y1="273.2" x2="960.0" y2="464.2" stroke="#F58518" stroke-width="2"/>
+<circle cx="80.0" cy="383.6" r="4.0" fill="#F58518" stroke="#fff" stroke-width="1"/>
+<circle cx="226.7" cy="250.9" r="4.0" fill="#F58518" stroke="#fff" stroke-width="1"/>
+<circle cx="373.3" cy="305.5" r="4.0" fill="#F58518" stroke="#fff" stroke-width="1"/>
+<circle cx="520.0" cy="348.9" r="4.0" fill="#F58518" stroke="#fff" stroke-width="1"/>
+<circle cx="666.7" cy="370.7" r="4.0" fill="#F58518" stroke="#fff" stroke-width="1"/>
+<circle cx="813.3" cy="273.2" r="4.0" fill="#F58518" stroke="#fff" stroke-width="1"/>
+<circle cx="960.0" cy="464.2" r="4.0" fill="#F58518" stroke="#fff" stroke-width="1"/>
+<line x1="80.0" y1="249.9" x2="226.7" y2="292.8" stroke="#54A24B" stroke-width="2"/>
+<line x1="226.7" y1="292.8" x2="373.3" y2="276.7" stroke="#54A24B" stroke-width="2"/>
+<line x1="373.3" y1="276.7" x2="520.0" y2="248.8" stroke="#54A24B" stroke-width="2"/>
+<line x1="520.0" y1="248.8" x2="666.7" y2="271.6" stroke="#54A24B" stroke-width="2"/>
+<line x1="666.7" y1="271.6" x2="813.3" y2="279.5" stroke="#54A24B" stroke-width="2"/>
+<line x1="813.3" y1="279.5" x2="960.0" y2="253.6" stroke="#54A24B" stroke-width="2"/>
+<circle cx="80.0" cy="249.9" r="4.0" fill="#54A24B" stroke="#fff" stroke-width="1"/>
+<circle cx="226.7" cy="292.8" r="4.0" fill="#54A24B" stroke="#fff" stroke-width="1"/>
+<circle cx="373.3" cy="276.7" r="4.0" fill="#54A24B" stroke="#fff" stroke-width="1"/>
+<circle cx="520.0" cy="248.8" r="4.0" fill="#54A24B" stroke="#fff" stroke-width="1"/>
+<circle cx="666.7" cy="271.6" r="4.0" fill="#54A24B" stroke="#fff" stroke-width="1"/>
+<circle cx="813.3" cy="279.5" r="4.0" fill="#54A24B" stroke="#fff" stroke-width="1"/>
+<circle cx="960.0" cy="253.6" r="4.0" fill="#54A24B" stroke="#fff" stroke-width="1"/>
+<line x1="80.0" y1="570.0" x2="100.0" y2="570.0" stroke="#4C78A8" stroke-width="2"/>
+<circle cx="90.0" cy="570.0" r="4.0" fill="#4C78A8" stroke="#fff" stroke-width="1"/>
+<text x="106.0" y="574.0" font-size="10" text-anchor="start" fill="#333" font-weight="normal">Normal (Basis)</text>
+<line x1="250.0" y1="570.0" x2="270.0" y2="570.0" stroke="#F58518" stroke-width="2"/>
+<circle cx="260.0" cy="570.0" r="4.0" fill="#F58518" stroke="#fff" stroke-width="1"/>
+<text x="276.0" y="574.0" font-size="10" text-anchor="start" fill="#333" font-weight="normal">Übertaktet</text>
+<line x1="420.0" y1="570.0" x2="440.0" y2="570.0" stroke="#54A24B" stroke-width="2"/>
+<circle cx="430.0" cy="570.0" r="4.0" fill="#54A24B" stroke="#fff" stroke-width="1"/>
+<text x="446.0" y="574.0" font-size="10" text-anchor="start" fill="#333" font-weight="normal">Untertaktet</text>
+</svg>
