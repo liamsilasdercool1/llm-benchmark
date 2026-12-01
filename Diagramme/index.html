@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="LLM-Benchmark: 7 Modelle, 3 Taktungsmodi, 59 Diagramme.">
+<title>LLM-Benchmark – Liam Heilmann</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;}
+html,body{height:100%;}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#f7f7f8;color:#111;-webkit-font-smoothing:antialiased;}
+a{color:inherit;text-decoration:none;}
+.bar{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid #eaeaea;padding:12px 20px;display:flex;align-items:center;gap:16px;flex-wrap:wrap;}
+.brand{display:flex;align-items:baseline;gap:10px;flex:0 0 auto;}
+.brand h1{font-size:18px;font-weight:700;letter-spacing:-.3px;}
+.brand span{font-size:13px;color:#888;}
+.bar-right{margin-left:auto;display:flex;align-items:center;gap:10px;flex:1 1 320px;justify-content:flex-end;min-width:240px;}
+.search{flex:1;max-width:360px;padding:9px 14px;border:1px solid #e5e5e5;border-radius:8px;font-size:14px;background:#fafafa;outline:none;transition:border-color .15s,box-shadow .15s;}
+.search:focus{border-color:#111;background:#fff;box-shadow:0 0 0 3px rgba(17,17,17,.06);}
+.dl-all{padding:9px 14px;border-radius:8px;font-size:13px;font-weight:600;background:#111;color:#fff;border:none;cursor:pointer;white-space:nowrap;transition:opacity .15s;}
+.dl-all:hover{opacity:.85;}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;padding:12px 20px;background:#fff;border-bottom:1px solid #eaeaea;position:sticky;top:62px;z-index:40;}
+.tab{padding:7px 12px;border:1px solid #e5e5e5;border-radius:999px;font-size:13px;background:#fafafa;cursor:pointer;transition:all .15s;white-space:nowrap;}
+.tab.active{background:#111;color:#fff;border-color:#111;}
+.tab:hover:not(.active){background:#f0f0f0;}
+.wrap{max-width:1500px;margin:0 auto;padding:28px 20px 60px;}
+.counter{color:#888;font-size:13px;margin-bottom:16px;}
+.grid{display:grid;gap:14px;grid-template-columns:1fr;}
+@media(min-width:600px){.grid{grid-template-columns:repeat(2,1fr);}}
+@media(min-width:900px){.grid{grid-template-columns:repeat(3,1fr);}}
+@media(min-width:1200px){.grid{grid-template-columns:repeat(4,1fr);}}
+@media(min-width:1600px){.grid{grid-template-columns:repeat(5,1fr);}}
+.card{background:#fff;border:1px solid #eee;border-radius:10px;overflow:hidden;opacity:0;transform:translateY(10px);transition:opacity .35s ease,transform .35s ease,border-color .15s;cursor:pointer;}
+.card.visible{opacity:1;transform:translateY(0);}
+.card:hover{border-color:#ccc;}
+.card img{width:100%;height:auto;display:block;aspect-ratio:4/3;object-fit:contain;background:#fff;}
+.card .meta{padding:9px 11px;display:flex;align-items:center;justify-content:space-between;gap:8px;}
+.card .name{font-size:12.5px;font-weight:500;color:#333;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.card .cat{font-size:11px;color:#999;}
+.dl-icon{font-size:14px;color:#666;padding:2px 6px;border:1px solid #e5e5e5;border-radius:6px;background:#fafafa;text-decoration:none;}
+.dl-icon:hover{background:#f0f0f0;color:#111;}
+.empty{text-align:center;padding:60px 0;color:#999;display:none;}
+.empty.show{display:block;}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.55);display:none;align-items:center;justify-content:center;z-index:100;padding:20px;backdrop-filter:blur(2px);}
+.modal.show{display:flex;animation:fade .18s;}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.modal-box{background:#fff;border-radius:12px;display:flex;width:min(1100px,100%);max-height:90vh;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.3);animation:pop .2s;}
+@keyframes pop{from{transform:scale(.97);opacity:0}to{transform:scale(1);opacity:1}}
+.modal-img{flex:1 1 60%;background:#f5f5f5;display:flex;align-items:center;justify-content:center;padding:16px;min-height:300px;}
+.modal-img img{max-width:100%;max-height:82vh;object-fit:contain;}
+.modal-side{flex:0 0 320px;border-left:1px solid #eee;padding:20px;display:flex;flex-direction:column;gap:14px;overflow:auto;}
+.modal-side h2{font-size:16px;font-weight:700;word-break:break-word;}
+.row{display:flex;flex-direction:column;gap:4px;}
+.row label{font-size:11px;text-transform:uppercase;letter-spacing:.6px;color:#999;font-weight:600;}
+.row p{font-size:14px;color:#333;line-height:1.5;}
+.dl-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px;}
+.dl-btn{padding:9px 12px;border-radius:8px;font-size:13px;font-weight:600;border:1px solid #e5e5e5;background:#fafafa;cursor:pointer;transition:background .15s,border-color .15s;}
+.dl-btn:hover{background:#f0f0f0;border-color:#ccc;}
+.dl-btn.primary{background:#111;color:#fff;border-color:#111;}
+.dl-btn.primary:hover{opacity:.85;}
+.modal-close{position:absolute;top:12px;right:16px;font-size:26px;color:#fff;background:none;border:none;cursor:pointer;}
+@media(max-width:760px){
+ .modal-box{flex-direction:column;}
+ .modal-side{flex:1 1 auto;border-left:none;border-top:1px solid #eee;max-height:40vh;}
+ .modal-img{min-height:220px;}
+}
+footer{text-align:center;padding:30px 20px 20px;color:#999;font-size:13px;}
+footer b{color:#333;font-weight:600;}
+</style>
+</head>
+<body>
+
+<div class="bar">
+  <div class="brand">
+    <h1>LLM-Benchmark</h1>
+    <span>von Liam Heilmann</span>
+  </div>
+  <div class="bar-right">
+    <input class="search" id="search" type="search" placeholder="Suchen…">
+    <a class="dl-all" href="diagramme.zip" download>Alle ↓</a>
+  </div>
+</div>
+<div class="tabs" id="tabs"></div>
+
+<div class="wrap">
+  <div class="counter" id="counter">0 Diagramme</div>
+  <div class="grid" id="grid"></div>
+  <div class="empty" id="empty">Keine Treffer.</div>
+</div>
+
+<div class="modal" id="modal">
+  <button class="modal-close" id="modalclose">×</button>
+  <div class="modal-box">
+    <div class="modal-img"><img id="modalimg" src="" alt=""></div>
+    <div class="modal-side">
+      <h2 id="mname"></h2>
+      <div class="row"><label>Typ</label><p id="mtype"></p></div>
+      <div class="row"><label>Kategorie</label><p id="mcat"></p></div>
+      <div class="row"><label>Metrik</label><p id="mmetric"></p></div>
+      <div class="row"><label>Bedeutung</label><p id="mdesc"></p></div>
+      <div class="row"><label>Download</label>
+        <div class="dl-row">
+          <a class="dl-btn primary" id="mpng" href="#" download>PNG</a>
+          <a class="dl-btn" id="msvg" href="#" download>SVG</a>
+          <a class="dl-btn" href="diagramme.zip" download>ZIP (alle)</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>© 2026 · <b>Liam Heilmann</b></footer>
+
+<script src="data.js"></script>
+<script>
+const data = (typeof diagramData !== 'undefined') ? diagramData : [];
+const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+const types = ['Alle', ...Array.from(new Set(data.map(d=>d.type)))];
+const cats = ['Alle', ...Array.from(new Set(data.map(d=>d.cat)))];
+let activeType = 'Alle';
+let activeCat = 'Alle';
+const tabs = document.getElementById('tabs');
+tabs.innerHTML = types.map(t=>`<button class="tab${t===activeType?' active':''}" data-type="${t}" role="tab" aria-selected="${t===activeType}">${esc(t)}</button>`).join('');
+tabs.addEventListener('click', e=>{
+  const btn = e.target.closest('.tab');
+  if(!btn) return;
+  activeType = btn.dataset.type;
+  tabs.querySelectorAll('.tab').forEach(b=>{b.classList.toggle('active', b.dataset.type===activeType); b.setAttribute('aria-selected', b.dataset.type===activeType);});
+  filter();
+});
+// category filter row
+const catBar = document.createElement('div');
+catBar.className = 'tabs';
+catBar.id = 'catTabs';
+catBar.innerHTML = cats.map(c=>`<button class="tab${c===activeCat?' active':''}" data-cat="${esc(c)}" role="tab" aria-selected="${c===activeCat}">${esc(c)}</button>`).join('');
+tabs.parentNode.insertBefore(catBar, tabs.nextSibling);
+catBar.addEventListener('click', e=>{
+  const btn = e.target.closest('.tab');
+  if(!btn) return;
+  activeCat = btn.dataset.cat;
+  catBar.querySelectorAll('.tab').forEach(b=>{b.classList.toggle('active', b.dataset.cat===activeCat); b.setAttribute('aria-selected', b.dataset.cat===activeCat);});
+  filter();
+});
+const grid=document.getElementById('grid');
+grid.innerHTML = data.map(d=>`<div class="card" tabindex="0" role="button" data-type="${esc(d.type)}" data-name="${esc(d.name)}" data-cat="${esc(d.cat)}" data-metric="${esc(d.metric)}" data-desc="${esc(d.desc)}" data-png="${esc(d.file)}" data-svg="${esc(d.svg)}"><img src="${esc(d.file)}" alt="${esc(d.name)}" loading="lazy"><div class="meta"><span class="name">${esc(d.name)}</span><a class="dl-icon" href="${esc(d.file)}" download="${esc(d.name)}.png" title="PNG laden" aria-label="PNG laden" onclick="event.stopPropagation()">↓</a></div></div>`).join('');
+const cards=[...document.querySelectorAll('.card')];
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target);}});},{threshold:.1});
+cards.forEach((c,i)=>{c.style.transitionDelay=(i%8)*35+'ms';io.observe(c);});
+
+const search=document.getElementById('search');
+const counter=document.getElementById('counter');
+const empty=document.getElementById('empty');
+function filter(){
+  const q=search.value.trim().toLowerCase();
+  let shown=0;
+  cards.forEach(c=>{
+    const dType=c.dataset.type;
+    const dCat=c.dataset.cat;
+    const okType = activeType==='Alle' || activeType===dType;
+    const okCat = activeCat==='Alle' || activeCat===dCat;
+    const haystack=(c.dataset.name+' '+c.dataset.cat+' '+c.dataset.metric+' '+c.dataset.desc+' '+dType).toLowerCase();
+    const okSearch = !q || haystack.includes(q);
+    const ok = okType && okCat && okSearch;
+    c.style.display = ok ? '' : 'none';
+    if(ok) shown++;
+  });
+  counter.textContent = shown + ' Diagramme';
+  empty.classList.toggle('show', shown===0);
+}
+search.addEventListener('input', filter);
+filter();
+
+const modal=document.getElementById('modal');
+const modalimg=document.getElementById('modalimg');
+const mname=document.getElementById('mname');
+const mtype=document.getElementById('mtype');
+const mcat=document.getElementById('mcat');
+const mmetric=document.getElementById('mmetric');
+const mdesc=document.getElementById('mdesc');
+const mpng=document.getElementById('mpng');
+const msvg=document.getElementById('msvg');
+document.addEventListener('click',e=>{
+  const card=e.target.closest('.card');
+  if(card){
+    const entry = data.find(d=>d.file===card.dataset.png) || {};
+    modalimg.src = card.dataset.png;
+    modalimg.alt = card.dataset.name;
+    mname.textContent = card.dataset.name;
+    mtype.textContent = entry.type || card.dataset.type;
+    mcat.textContent = card.dataset.cat;
+    mmetric.textContent = entry.metric || '';
+    mdesc.textContent = card.dataset.desc;
+    mpng.href = card.dataset.png;
+    mpng.download = (entry.name || card.dataset.name) + '.png';
+    msvg.href = card.dataset.svg;
+    msvg.download = (entry.name || card.dataset.name) + '.svg';
+    modal.classList.add('show');
+  }
+});
+document.addEventListener('keydown',e=>{
+  if(document.activeElement && document.activeElement.classList.contains('card') && (e.key==='Enter'||e.key===' ')){
+    e.preventDefault(); document.activeElement.click();
+  }
+});
+document.getElementById('modalclose').addEventListener('click',()=>modal.classList.remove('show'));
+modal.addEventListener('click',e=>{if(e.target===modal)modal.classList.remove('show');});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')modal.classList.remove('show');});
+</script>
+</body>
+</html>

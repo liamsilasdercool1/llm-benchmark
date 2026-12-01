@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620" font-family="DejaVu Sans, Liberation Sans, sans-serif">
+<rect x="0.0" y="0.0" width="900.0" height="620.0" fill="#ffffff" stroke="#ffffff" stroke-width="0" rx="0"/>
+<text x="450.0" y="35.0" font-size="18" text-anchor="middle" fill="#111" font-weight="bold">CPU vs. RAM</text>
+<text x="450.0" y="605.0" font-size="13" text-anchor="middle" fill="#333" font-weight="normal">CPU (%)</text>
+<text x="18.0" y="310.0" font-size="13" text-anchor="middle" fill="#333" font-weight="normal" transform="rotate(-90.0 18.0 310.0)">RAM (MB)</text>
+<line x1="80.0" y1="60.0" x2="80.0" y2="550.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="80.0" y="566.0" font-size="9" text-anchor="middle" fill="#555" font-weight="normal">21.0</text>
+<line x1="80.0" y1="550.0" x2="860.0" y2="550.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="72.0" y="554.0" font-size="9" text-anchor="end" fill="#555" font-weight="normal">1530.8</text>
+<line x1="236.0" y1="60.0" x2="236.0" y2="550.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="236.0" y="566.0" font-size="9" text-anchor="middle" fill="#555" font-weight="normal">26.8</text>
+<line x1="80.0" y1="452.0" x2="860.0" y2="452.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="72.0" y="456.0" font-size="9" text-anchor="end" fill="#555" font-weight="normal">1912.2</text>
+<line x1="392.0" y1="60.0" x2="392.0" y2="550.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="392.0" y="566.0" font-size="9" text-anchor="middle" fill="#555" font-weight="normal">32.6</text>
+<line x1="80.0" y1="354.0" x2="860.0" y2="354.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="72.0" y="358.0" font-size="9" text-anchor="end" fill="#555" font-weight="normal">2293.7</text>
+<line x1="548.0" y1="60.0" x2="548.0" y2="550.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="548.0" y="566.0" font-size="9" text-anchor="middle" fill="#555" font-weight="normal">38.3</text>
+<line x1="80.0" y1="256.0" x2="860.0" y2="256.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="72.0" y="260.0" font-size="9" text-anchor="end" fill="#555" font-weight="normal">2675.1</text>
+<line x1="704.0" y1="60.0" x2="704.0" y2="550.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="704.0" y="566.0" font-size="9" text-anchor="middle" fill="#555" font-weight="normal">44.1</text>
+<line x1="80.0" y1="158.0" x2="860.0" y2="158.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="72.0" y="162.0" font-size="9" text-anchor="end" fill="#555" font-weight="normal">3056.5</text>
+<line x1="860.0" y1="60.0" x2="860.0" y2="550.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="860.0" y="566.0" font-size="9" text-anchor="middle" fill="#555" font-weight="normal">49.9</text>
+<line x1="80.0" y1="60.0" x2="860.0" y2="60.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="72.0" y="64.0" font-size="9" text-anchor="end" fill="#555" font-weight="normal">3438.0</text>
+<line x1="80.0" y1="550.0" x2="860.0" y2="550.0" stroke="#333" stroke-width="1"/>
+<line x1="80.0" y1="60.0" x2="80.0" y2="550.0" stroke="#333" stroke-width="1"/>
+<circle cx="329.1" cy="140.3" r="5.0" fill="#4C78A8" stroke="#fff" stroke-width="1"/>
+<text x="335.1" y="134.3" font-size="8" text-anchor="start" fill="#4C78A8" font-weight="normal">Qwen3 0.6B</text>
+<circle cx="609.0" cy="336.0" r="5.0" fill="#4C78A8" stroke="#fff" stroke-width="1"/>
+<text x="615.0" y="330.0" font-size="8" text-anchor="start" fill="#4C78A8" font-weight="normal">SmolLM2 1.7B</text>
+<circle cx="227.3" cy="144.6" r="5.0" fill="#4C78A8" stroke="#fff" stroke-width="1"/>
+<text x="233.3" y="138.6" font-size="8" text-anchor="start" fill="#4C78A8" font-weight="normal">Qwen2.5 1.5B</text>
+<circle cx="478.5" cy="146.3" r="5.0" fill="#4C78A8" stroke="#fff" stroke-width="1"/>
+<text x="484.5" y="140.3" font-size="8" text-anchor="start" fill="#4C78A8" font-weight="normal">Llama 3.2 3B</text>
+<circle cx="588.8" cy="146.3" r="5.0" fill="#4C78A8" stroke="#fff" stroke-width="1"/>
+<text x="594.8" y="140.3" font-size="8" text-anchor="start" fill="#4C78A8" font-weight="normal">Phi-4 mini</text>
+<circle cx="657.1" cy="230.8" r="5.0" fill="#4C78A8" stroke="#fff" stroke-width="1"/>
+<text x="663.1" y="224.8" font-size="8" text-anchor="start" fill="#4C78A8" font-weight="normal">Qwen2.5 7B</text>
+<circle cx="737.4" cy="148.8" r="5.0" fill="#4C78A8" stroke="#fff" stroke-width="1"/>
+<text x="743.4" y="142.8" font-size="8" text-anchor="start" fill="#4C78A8" font-weight="normal">Gemma2 9B</text>
+<circle cx="270.5" cy="424.0" r="5.0" fill="#F58518" stroke="#fff" stroke-width="1"/>
+<text x="276.5" y="418.0" font-size="8" text-anchor="start" fill="#F58518" font-weight="normal">Qwen3 0.6B</text>
+<circle cx="620.1" cy="288.4" r="5.0" fill="#F58518" stroke="#fff" stroke-width="1"/>
+<text x="626.1" y="282.4" font-size="8" text-anchor="start" fill="#F58518" font-weight="normal">SmolLM2 1.7B</text>
+<circle cx="143.2" cy="344.2" r="5.0" fill="#F58518" stroke="#fff" stroke-width="1"/>
+<text x="149.2" y="338.2" font-size="8" text-anchor="start" fill="#F58518" font-weight="normal">Qwen2.5 1.5B</text>
+<circle cx="347.9" cy="388.5" r="5.0" fill="#F58518" stroke="#fff" stroke-width="1"/>
+<text x="353.9" y="382.5" font-size="8" text-anchor="start" fill="#F58518" font-weight="normal">Llama 3.2 3B</text>
+<circle cx="460.6" cy="410.9" r="5.0" fill="#F58518" stroke="#fff" stroke-width="1"/>
+<text x="466.6" y="404.9" font-size="8" text-anchor="start" fill="#F58518" font-weight="normal">Phi-4 mini</text>
+<circle cx="618.4" cy="311.3" r="5.0" fill="#F58518" stroke="#fff" stroke-width="1"/>
+<text x="624.4" y="305.3" font-size="8" text-anchor="start" fill="#F58518" font-weight="normal">Qwen2.5 7B</text>
+<circle cx="609.7" cy="506.3" r="5.0" fill="#F58518" stroke="#fff" stroke-width="1"/>
+<text x="615.7" y="500.3" font-size="8" text-anchor="start" fill="#F58518" font-weight="normal">Gemma2 9B</text>
+<circle cx="302.6" cy="287.5" r="5.0" fill="#54A24B" stroke="#fff" stroke-width="1"/>
+<text x="308.6" y="281.5" font-size="8" text-anchor="start" fill="#54A24B" font-weight="normal">Qwen3 0.6B</text>
+<circle cx="581.5" cy="331.3" r="5.0" fill="#54A24B" stroke="#fff" stroke-width="1"/>
+<text x="587.5" y="325.3" font-size="8" text-anchor="start" fill="#54A24B" font-weight="normal">SmolLM2 1.7B</text>
+<circle cx="195.4" cy="314.9" r="5.0" fill="#54A24B" stroke="#fff" stroke-width="1"/>
+<text x="201.4" y="308.9" font-size="8" text-anchor="start" fill="#54A24B" font-weight="normal">Qwen2.5 1.5B</text>
+<circle cx="423.8" cy="286.3" r="5.0" fill="#54A24B" stroke="#fff" stroke-width="1"/>
+<text x="429.8" y="280.3" font-size="8" text-anchor="start" fill="#54A24B" font-weight="normal">Llama 3.2 3B</text>
+<circle cx="522.9" cy="309.6" r="5.0" fill="#54A24B" stroke="#fff" stroke-width="1"/>
+<text x="528.9" y="303.6" font-size="8" text-anchor="start" fill="#54A24B" font-weight="normal">Phi-4 mini</text>
+<circle cx="628.1" cy="317.6" r="5.0" fill="#54A24B" stroke="#fff" stroke-width="1"/>
+<text x="634.1" y="311.6" font-size="8" text-anchor="start" fill="#54A24B" font-weight="normal">Qwen2.5 7B</text>
+<circle cx="678.8" cy="291.3" r="5.0" fill="#54A24B" stroke="#fff" stroke-width="1"/>
+<text x="684.8" y="285.3" font-size="8" text-anchor="start" fill="#54A24B" font-weight="normal">Gemma2 9B</text>
+</svg>

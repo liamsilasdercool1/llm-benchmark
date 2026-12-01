@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="600" viewBox="0 0 720 600" font-family="DejaVu Sans, Liberation Sans, sans-serif">
+<rect x="0.0" y="0.0" width="720.0" height="600.0" fill="#ffffff" stroke="#ffffff" stroke-width="0" rx="0"/>
+<text x="360.0" y="35.0" font-size="18" text-anchor="middle" fill="#111" font-weight="bold">Energie-Anteil – Untertaktet</text>
+<path d="M 360.0 310.0 L 360.0 130.0 A 180.0 180.0 0 0 1 460.0 160.3 Z" fill="#4C78A8" stroke="#fff" stroke-width="1"/>
+<text x="392.4" y="207.2" font-size="9" text-anchor="middle" fill="#fff" font-weight="bold">9%</text>
+<path d="M 360.0 310.0 L 460.0 160.3 A 180.0 180.0 0 0 1 537.9 282.4 Z" fill="#F58518" stroke="#fff" stroke-width="1"/>
+<text x="454.1" y="254.0" font-size="9" text-anchor="middle" fill="#fff" font-weight="bold">13%</text>
+<path d="M 360.0 310.0 L 537.9 282.4 A 180.0 180.0 0 0 1 536.7 344.1 Z" fill="#54A24B" stroke="#fff" stroke-width="1"/>
+<text x="471.6" y="316.0" font-size="9" text-anchor="middle" fill="#fff" font-weight="bold">5%</text>
+<path d="M 360.0 310.0 L 536.7 344.1 A 180.0 180.0 0 0 1 483.2 441.3 Z" fill="#E45756" stroke="#fff" stroke-width="1"/>
+<text x="457.7" y="367.9" font-size="9" text-anchor="middle" fill="#fff" font-weight="bold">10%</text>
+<path d="M 360.0 310.0 L 483.2 441.3 A 180.0 180.0 0 0 1 348.2 489.6 Z" fill="#72B7B2" stroke="#fff" stroke-width="1"/>
+<text x="397.7" y="419.1" font-size="9" text-anchor="middle" fill="#fff" font-weight="bold">13%</text>
+<path d="M 360.0 310.0 L 348.2 489.6 A 180.0 180.0 0 0 1 180.2 318.7 Z" fill="#EECA3B" stroke="#fff" stroke-width="1"/>
+<text x="280.4" y="392.2" font-size="9" text-anchor="middle" fill="#fff" font-weight="bold">23%</text>
+<path d="M 360.0 310.0 L 180.2 318.7 A 180.0 180.0 0 0 1 360.0 130.0 Z" fill="#B279A2" stroke="#fff" stroke-width="1"/>
+<text x="279.2" y="237.0" font-size="9" text-anchor="middle" fill="#fff" font-weight="bold">26%</text>
+<circle cx="360.0" cy="310.0" r="99.0" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<rect x="40.0" y="542.0" width="14.0" height="14.0" fill="#4C78A8" stroke="#fff" stroke-width="1" rx="3"/>
+<text x="58.0" y="554.0" font-size="10" text-anchor="start" fill="#333" font-weight="normal">Qwen3 0.6B (9%)</text>
+<rect x="270.0" y="542.0" width="14.0" height="14.0" fill="#F58518" stroke="#fff" stroke-width="1" rx="3"/>
+<text x="288.0" y="554.0" font-size="10" text-anchor="start" fill="#333" font-weight="normal">SmolLM2 1.7B (13%)</text>
+<rect x="500.0" y="542.0" width="14.0" height="14.0" fill="#54A24B" stroke="#fff" stroke-width="1" rx="3"/>
+<text x="518.0" y="554.0" font-size="10" text-anchor="start" fill="#333" font-weight="normal">Qwen2.5 1.5B (5%)</text>
+<rect x="40.0" y="560.0" width="14.0" height="14.0" fill="#E45756" stroke="#fff" stroke-width="1" rx="3"/>
+<text x="58.0" y="572.0" font-size="10" text-anchor="start" fill="#333" font-weight="normal">Llama 3.2 3B (10%)</text>
+<rect x="270.0" y="560.0" width="14.0" height="14.0" fill="#72B7B2" stroke="#fff" stroke-width="1" rx="3"/>
+<text x="288.0" y="572.0" font-size="10" text-anchor="start" fill="#333" font-weight="normal">Phi-4 mini (13%)</text>
+<rect x="500.0" y="560.0" width="14.0" height="14.0" fill="#EECA3B" stroke="#fff" stroke-width="1" rx="3"/>
+<text x="518.0" y="572.0" font-size="10" text-anchor="start" fill="#333" font-weight="normal">Qwen2.5 7B (23%)</text>
+<rect x="40.0" y="578.0" width="14.0" height="14.0" fill="#B279A2" stroke="#fff" stroke-width="1" rx="3"/>
+<text x="58.0" y="590.0" font-size="10" text-anchor="start" fill="#333" font-weight="normal">Gemma2 9B (26%)</text>
+</svg>
