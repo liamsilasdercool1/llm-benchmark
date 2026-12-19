@@ -1,0 +1,344 @@
+timestamp,test_name,model,prompt_id,difficulty,description,custom_description,prompt,response,ttft_ms,tpot_ms,total_duration_ms,total_tokens,tokens_per_sec,avg_power_w,total_energy_wh,total_energy_kwh,total_energy_joules,energy_per_token_j,quality_correct,cpu_usage_pct,ram_used_mb
+2026-11-14T08:06:02.632970565+00:00,gemma2_9b_p1,gemma2:9b,p1,Leicht,Grundlegendes Rechenverständnis und logische Textverarbeitung.,,"Wenn 3 Äpfel 1,50 € kosten, wie viel kosten dann 7 Äpfel? Antworte ausschließlich mit dem Endbetrag in €.","3,50 €",18535,3301.6666666666665,19810,6,0.3028773346794548,136.7352173955865,0.7524235157240469,0.0007524235157240469,2708.7246566065683,451.45410943442806,true,18.09026,1387
+2026-11-14T08:06:54.015016415+00:00,gemma2_9b_p2,gemma2:9b,p2,Leicht,Strukturierte Datenextraktion und Logik.,,"In einer Schachtel liegen 5 rote, 3 blaue und 2 grüne Kugeln. Wie hoch ist die Wahrscheinlichkeit (als Bruch), eine rote Kugel zu ziehen?","Hier ist die Lösung:
+
+* **1. Schritt: Zählen Sie die Gesamtzahl der Kugeln.** Es gibt 5 + 3 + 2 = 10 Kugeln.
+
+* **2. Schritt: Zählen Sie die Anzahl der roten Kugeln.** Es gibt 5 rote Kugeln.
+
+* **3. Schritt: Berechnen Sie das Verhältnis der roten Kugeln zur Gesamtzahl der Kugeln.** 5 rote Kugeln / 10 Kugeln = 1/2
+
+Die Wahrscheinlichkeit, eine rote Kugel zu ziehen, ist **1/2**. 
+
+
+",8443,308.5121951219512,37947,123,3.2413629535931694,157.56313920276412,1.6608467898131365,0.0016608467898131362,5979.04844332729,48.61014994575033,true,47.007298,1337
+2026-11-14T08:07:24.183036243+00:00,gemma2_9b_p3,gemma2:9b,p3,Mittel,Programmierlogik und Syntax-Präzision in Python.,,"Schreibe eine Python-Funktion mit dem Namen `is_palindrome(text)`, die prüft, ob ein String ein Palindrom ist (Groß-/Kleinschreibung und Leerzeichen ignorieren). Gib nur den Python-Code aus.","```python
+def is_palindrome(text):
+  text = text.lower().replace("" "", """")
+  return text == text[::-1]
+```",8452,484.8235294117647,16484,34,2.0626061635525357,153.40499960106413,0.702424448173317,0.0007024244481733169,2528.7280134239413,74.37435333599828,true,41.863655,1382
+2026-11-14T08:08:43.856108825+00:00,gemma2_9b_p4,gemma2:9b,p4,Mittel,Strukturierte Formatierung und Textanalyse.,,"Erstelle eine Markdown-Tabelle mit den drei Hauptaggregatzuständen von Wasser (fest, flüssig, gasförmig) und nenne jeweils ein typisches physikalisches Merkmal.","## Aggregatzustände von Wasser
+
+| Aggregatzustand | Physikalisches Merkmal |
+|---|---|
+| Fest (Eis) |  starre Form und definierte Größe |
+| Flüssig (Wasser) | nimmt die Form des Gefäßes an |
+| Gasförmig (Wasserdampf) | keine feste Form und keine definierte Größe |
+
+
+",8469,347.2207792207792,26736,77,2.8800119688809094,155.77659529736252,1.1569008477417455,0.0011569008477417455,4164.843051870284,54.08887080351019,true,45.286392,1348
+2026-11-14T08:09:39.465742006+00:00,gemma2_9b_p5,gemma2:9b,p5,Extrem hart,Tiefes logisches Schlussfolgern und Abstraktionsvermögen.,,"In einem Raum sind drei Schalter, die zu drei Lampen im Nachbarraum gehören. Wie findest du heraus, welcher Schalter zu welcher Lampe gehört, wenn du den Raum nur einmal betreten darfst? Erkläre die Logik in max. 4 Sätzen.","Hier ist die Lösung:
+
+1. **Schalte den ersten Schalter ein und lasse ihn für einige Minuten brennen.**  
+2. **Schalte den ersten Schalter aus und schalte den zweiten Schalter ein.**
+3. **Betritt den Nachbarraum und beobachte die Lampen.**
+4. **Die leuchtende Lampe ist mit dem zweiten Schalter verbunden, die warme Lampe mit dem ersten Schalter und die ausgelassene Lampe mit dem dritten.**
+
+
+Die Wärme der Glühbirne hilft dir dabei, den Schalter mit der Lampe zu identifizieren, die zuvor eingeschaltet war. 
+",8638,320.984496124031,41407,129,3.1154152679498637,159.03201332576035,1.829177382161044,0.0018291773821610437,6585.0385757797585,51.04681066495937,true,49.753815,2336
+2026-11-14T08:10:34.600396636+00:00,gemma2_9b_p6,gemma2:9b,p6,Extrem hart,Algorithmisches Denken und Kombinatorik.,,"Ein Frosch sitzt am Grund eines 10 Meter tiefen Brunnens. Jedes Tag klettert er 3 Meter hoch, rutscht aber nachts wieder 2 Meter ab. An welchem Tag erreicht er den Rand des Brunnens? Erkläre kurz den Rechenweg.","Hier ist der Rechenweg:
+
+* **Täglich Fortschritt:** Der Frosch macht jeden Tag einen netten Fortschritt von 3 Meter - 2 Meter = 1 Meter.
+* **Tage bis zum 9. Meter:**  Nach 9 Tagen klettert der Frosch bis zum 9. Meter.
+* **10 Meter am 10. Tag:** Am 10. Tag klettert er die letzten 3 Meter und erreicht den Rand des Brunnens.
+
+
+**Antwort:** Der Frosch erreicht den Rand des Brunnens am **10. Tag**. 
+",8831,327.2015503875969,42209,129,3.05622023739013,158.65193429774448,1.860149859659305,0.0018601498596593049,6696.539494773497,51.91115887421315,false,49.25418,2093
+2026-11-14T08:10:50.065297073+00:00,gemma2_9b_p7,gemma2:9b,p7,Leicht,Character-Level-Counting (Meme-Test für Tokenisierung).,,Wie oft kommt der Buchstabe 'e' im Wort 'August' vor? Antworte nur mit der Zahl.,1,7007,3646.0,7292,2,0.27427317608337903,152.40516213237223,0.30870512285257173,0.00030870512285257175,1111.3384422692582,555.6692211346291,false,33.089645,2023
+2026-11-14T08:11:04.443446978+00:00,hf.co/lm-kit/qwen-3-0.6b-instruct-gguf_latest_p1,hf.co/lm-kit/qwen-3-0.6b-instruct-gguf:latest,p1,Leicht,Grundlegendes Rechenverständnis und logische Textverarbeitung.,,"Wenn 3 Äpfel 1,50 € kosten, wie viel kosten dann 7 Äpfel? Antworte ausschließlich mit dem Endbetrag in €.",3.50,2193,18.49789029535865,4384,237,54.060218978102185,202.29254117218656,0.24634736124968495,0.00024634736124968496,886.8505004988659,3.74198523417243,true,21.30814,2063
+2026-11-14T08:11:17.260426786+00:00,hf.co/lm-kit/qwen-3-0.6b-instruct-gguf_latest_p2,hf.co/lm-kit/qwen-3-0.6b-instruct-gguf:latest,p2,Leicht,Strukturierte Datenextraktion und Logik.,,"In einer Schachtel liegen 5 rote, 3 blaue und 2 grüne Kugeln. Wie hoch ist die Wahrscheinlichkeit (als Bruch), eine rote Kugel zu ziehen?","Die Wahrscheinlichkeit, eine rote Kugel zu ziehen, berechnet sich als Bruch der Anzahl der roten Kugeln durch die Gesamtauswahl der Kugeln. 
+
+- Anzahl der roten Kugeln: 5  
+- Gesamtauswahl der Kugeln: $5 + 3 + 2 = 10$
+
+Die Wahrscheinlichkeit ist daher:
+
+$$
+\frac{5}{10} = \frac{1}{2}
+$$
+
+**Antwort:** Die Wahrscheinlichkeit ist $\frac{1}{2}$.",1437,11.97542242703533,7796,651,83.50436121087738,197.16217497543337,0.42696564336346626,0.00042696564336346625,1537.0763161084783,2.361100331963869,true,29.622952,1983
+2026-11-14T08:11:42.924359296+00:00,hf.co/lm-kit/qwen-3-0.6b-instruct-gguf_latest_p3,hf.co/lm-kit/qwen-3-0.6b-instruct-gguf:latest,p3,Mittel,Programmierlogik und Syntax-Präzision in Python.,,"Schreibe eine Python-Funktion mit dem Namen `is_palindrome(text)`, die prüft, ob ein String ein Palindrom ist (Groß-/Kleinschreibung und Leerzeichen ignorieren). Gib nur den Python-Code aus.","```python
+import re
+
+def is_palindrome(text):
+    text = text.lower()
+    text = re.sub(r'[^a-z0-9]', '', text)
+    return text == text[::-1]
+```",1439,12.46694214876033,6034,484,80.21213125621479,190.92333420635097,0.32000872183364487,0.0003200087218336449,1152.0313986011215,2.380230162399011,true,29.052052,1974
+2026-11-14T08:12:01.420347130+00:00,hf.co/lm-kit/qwen-3-0.6b-instruct-gguf_latest_p4,hf.co/lm-kit/qwen-3-0.6b-instruct-gguf:latest,p4,Mittel,Strukturierte Formatierung und Textanalyse.,,"Erstelle eine Markdown-Tabelle mit den drei Hauptaggregatzuständen von Wasser (fest, flüssig, gasförmig) und nenne jeweils ein typisches physikalisches Merkmal.","```markdown
+| Hauptaggregatzuständen | Typisches Merkmal |
+|--------------------------|------------------|
+| Fest Wasser               | Hohe Dichte      |
+| Flüssig Wasser           | Hohe spezifische Wärme |
+| Gasförmiger Wasser       | Hohe thermische Konduktivität |
+```",1432,14.510948905109489,3976,274,68.91348088531187,179.54955778362873,0.1983025115965855,0.0001983025115965855,713.8890417477078,2.60543445893324,false,27.856224,2019
+2026-11-14T08:12:41.108937113+00:00,hf.co/lm-kit/qwen-3-0.6b-instruct-gguf_latest_p5,hf.co/lm-kit/qwen-3-0.6b-instruct-gguf:latest,p5,Extrem hart,Tiefes logisches Schlussfolgern und Abstraktionsvermögen.,,"In einem Raum sind drei Schalter, die zu drei Lampen im Nachbarraum gehören. Wie findest du heraus, welcher Schalter zu welcher Lampe gehört, wenn du den Raum nur einmal betreten darfst? Erkläre die Logik in max. 4 Sätzen.","Wenn du den Raum nur einmal betreten darfst, kannst du die Schalter und Lampen anhand der Wahrnehmung des Raums deduzieren. Da du nur einmal reisen kannst, kannst du die Anschlussposition der Lampen mit den angeschlossenen Schaltern bestimmen. Logisch lässt sich das vorab veranschlagen: Wenn du die Schalter ansehen, kannst du feststellen, welcher Schalter zu welcher Lampe gehört. Dieses Wissen ermöglicht dir, die korrekte Anschlussposition zu bestimmen. Die Logik liegt darin, die Anschlussposition durch die Wahrnehmung der Schalter zu bestimmen, ohne dass du die exakten Anschlusspositionen im Raum beachten musst. 
+
+**Antwort:**  
+Die Schalter, die zu den Lampen zugehören, können durch die Wahrnehmung der angeschlossenen Schalter bestimmt werden. Da du nur einmal in den Raum reisen kannst, kannst du die Anschlussposition der Lampen mit den angeschlossenen Schaltern bestimmen. Die Logik liegt darin, die Anschlussposition durch die Wahrnehmung der Schalter zu bestimmen, ohne dass du die exakten Anschlusspositionen im Raum beachten musst.",1463,12.54072620215898,25558,2038,79.74019876359652,222.11957894381635,1.576925610735016,0.001576925610735016,5676.932198646058,2.7855408236732377,false,31.5412,2041
+2026-11-14T08:13:09.337966649+00:00,hf.co/lm-kit/qwen-3-0.6b-instruct-gguf_latest_p6,hf.co/lm-kit/qwen-3-0.6b-instruct-gguf:latest,p6,Extrem hart,Algorithmisches Denken und Kombinatorik.,,"Ein Frosch sitzt am Grund eines 10 Meter tiefen Brunnens. Jedes Tag klettert er 3 Meter hoch, rutscht aber nachts wieder 2 Meter ab. An welchem Tag erreicht er den Rand des Brunnens? Erkläre kurz den Rechenweg.","Anschließend wird der Rechenweg wie folgt definiert:  
+Jeder Tag erreicht der Frosch eine Netto-Gewinn-Plus von 1 Meter (3 Meter climb - 2 Meter abwurf). Nach 8 dieser Tage erreicht er die 10 Meter tiefen Brunnens.  
+**Antwort:** Der Frosch erreicht den Rand am **8. Tag**.",1472,11.845,14214,1200,84.42380751371887,211.98125714721135,0.8369726636362396,0.0008369726636362396,3013.1015890904628,2.510917990908719,true,30.916306,2006
+2026-11-14T08:13:22.902232343+00:00,hf.co/lm-kit/qwen-3-0.6b-instruct-gguf_latest_p7,hf.co/lm-kit/qwen-3-0.6b-instruct-gguf:latest,p7,Leicht,Character-Level-Counting (Meme-Test für Tokenisierung).,,Wie oft kommt der Buchstabe 'e' im Wort 'August' vor? Antworte nur mit der Zahl.,0,1442,15.762557077625573,3452,219,63.441483198146,169.80720870081583,0.16282624567644896,0.00016282624567644897,586.1744844352163,2.6765958193388872,true,26.232523,2063
+2026-11-14T08:13:54.422691188+00:00,llama3.2_3b_p1,llama3.2:3b,p1,Leicht,Grundlegendes Rechenverständnis und logische Textverarbeitung.,,"Wenn 3 Äpfel 1,50 € kosten, wie viel kosten dann 7 Äpfel? Antworte ausschließlich mit dem Endbetrag in €.","Um die Kosten von 7 Äpfeln zu ermitteln, können Sie das Verhältnis zwischen den Kosten von 3 Äpfeln und 7 Äpfeln herleiten.
+
+3 Äpfel kosten 1,50 €, also Kosten pro Äpfel = 1,50 € ÷ 3 = 0,50 €
+
+7 Äpfel kosten also 7 × 0,50 € = 3,50 €",7246,105.02105263157895,9977,95,9.52190037085296,162.6590451588531,0.4507914704305215,0.0004507914704305215,1622.8492935498775,17.08262414263029,true,22.512152,2051
+2026-11-14T08:14:08.398057669+00:00,llama3.2_3b_p2,llama3.2:3b,p2,Leicht,Strukturierte Datenextraktion und Logik.,,"In einer Schachtel liegen 5 rote, 3 blaue und 2 grüne Kugeln. Wie hoch ist die Wahrscheinlichkeit (als Bruch), eine rote Kugel zu ziehen?","Um die Wahrscheinlichkeit einer roten Kugel zu ziehen, teilen wir die Anzahl der roten Kugeln durch die Gesamtzahl der Kugeln.
+
+Anzahl der roten Kugeln: 5
+Gesamtzahl der Kugeln: 5 + 3 + 2 = 10
+
+Die Wahrscheinlichkeit einer roten Kugel zu ziehen beträgt also:
+
+5/10 = 1/2
+
+In Bruchform ist die Wahrscheinlichkeit also 1/2.",3598,59.94690265486726,6774,113,16.68142899320933,195.05348815049393,0.36702564686984607,0.0003670256468698461,1321.292328731446,11.692852466649963,true,35.318428,2023
+2026-11-14T08:14:35.615447537+00:00,llama3.2_3b_p3,llama3.2:3b,p3,Mittel,Programmierlogik und Syntax-Präzision in Python.,,"Schreibe eine Python-Funktion mit dem Namen `is_palindrome(text)`, die prüft, ob ein String ein Palindrom ist (Groß-/Kleinschreibung und Leerzeichen ignorieren). Gib nur den Python-Code aus.","```python
+def is_palindrome(text):
+    """"""
+    Prüft, ob ein String ein Palindrom ist.
+    
+    Args:
+    text (str): Der zu prüfende String.
+    
+    Returns:
+    bool: True, wenn der String ein Palindrom ist, False sonst.
+    """"""
+    text = ''.join(c for c in text if c.isalnum()).lower()
+    return text == text[::-1]
+```",3608,68.78021978021978,6259,91,14.539063748202588,216.49404179941817,0.3763989465618217,0.0003763989465618217,1355.0362076225583,14.89050777607207,true,37.667614,2108
+2026-11-14T08:14:57.331731368+00:00,llama3.2_3b_p4,llama3.2:3b,p4,Mittel,Strukturierte Formatierung und Textanalyse.,,"Erstelle eine Markdown-Tabelle mit den drei Hauptaggregatzuständen von Wasser (fest, flüssig, gasförmig) und nenne jeweils ein typisches physikalisches Merkmal.","Hier ist eine Markdown-Tabelle mit den drei Hauptaggregatzuständen von Wasser und ein typisches physikalisches Merkmal pro Zustand:
+
+| Zustand | Merkmal |
+| --- | --- |
+| Fest (Eis) | Kristallstruktur: Wassertropfen haben eine reguläre, dreidimensionale Anordnung der Wassermoleküle. |
+| Flüssig (Wasser) | Oberflächenverschiebung: Die Oberflächenverschiebung von Wasser ist eine der höchsten der bekannten Flüssigkeiten, was eine große Oberflächenkräfte erzeugt. |
+| Gasförmig (Dampf) | Wärmeleitfähigkeit: Wasser ist eine gute Wärmeleiter, was bedeutet, dass es Wärme effizient überträgt, wenn es von einem Ort zum anderen fließt. |
+
+Ich hoffe, das hilft! Lass mich wissen, wenn du noch weitere Fragen hast.",3056,38.93607305936073,8527,219,25.68312419373754,250.4759161539776,0.5932800380680463,0.0005932800380680463,2135.8081370449668,9.752548570981585,false,33.758247,2102
+2026-11-14T08:15:31.395278214+00:00,llama3.2_3b_p5,llama3.2:3b,p5,Extrem hart,Tiefes logisches Schlussfolgern und Abstraktionsvermögen.,,"In einem Raum sind drei Schalter, die zu drei Lampen im Nachbarraum gehören. Wie findest du heraus, welcher Schalter zu welcher Lampe gehört, wenn du den Raum nur einmal betreten darfst? Erkläre die Logik in max. 4 Sätzen.","Um herauszufinden, welcher Schalter zu welcher Lampe gehört, solltest du den Raum nur einmal betreten und dabei die folgende Logik anwenden:
+
+- Schalte jeden Schalter ab und beobachte, welcher Schalter die entsprechende Lampe einschaltet.
+- Wenn ein Schalter eine Lampe einschaltet, ist er der richtige Schalter für die entsprechende Lampe.
+- Wenn ein Schalter eine andere Lampe einschaltet, ist er der falsche Schalter für die entsprechende Lampe.
+- Durch diese Methode kannst du die richtigen Paare von Schaltern und Lampen identifizieren.",3079,47.23741007194245,6566,139,21.16966189460859,211.8033039641608,0.3863056927301888,0.0003863056927301888,1390.7004938286798,10.005039523947335,false,42.53962,2435
+2026-11-14T08:15:49.447833814+00:00,llama3.2_3b_p6,llama3.2:3b,p6,Extrem hart,Algorithmisches Denken und Kombinatorik.,,"Ein Frosch sitzt am Grund eines 10 Meter tiefen Brunnens. Jedes Tag klettert er 3 Meter hoch, rutscht aber nachts wieder 2 Meter ab. An welchem Tag erreicht er den Rand des Brunnens? Erkläre kurz den Rechenweg.","Lass uns gemeinsam den Rechenweg durchgehen:
+
+1. Der Frosch klettert jeden Tag 3 Meter hoch und rutscht dann 2 Meter ab. Das bedeutet, er macht einen Fortschritt von 1 Meter pro Tag (3 Meter hoch - 2 Meter ab).
+2. Der Brunnenspiegel ist 10 Meter tief. Der Frosch klettert also immer 1 Meter höher, bis er den Rand des Brunnens erreicht.
+3. Wir können die Anzahl der Tage berechnen, indem wir den Brunnenspiegel durch den Fortschritt pro Tag dividieren: 10 Meter / 1 Meter = 10 Tage.
+4. Der Frosch erreicht den Rand des Brunnens am 11. Tag (da er sich am 11. Tag 3 Meter hoch klettert und den Rand des Brunnens erreicht).
+
+Zusammenfassend: Der Frosch erreicht den Rand des Brunnens am 11. Tag.",3046,38.9041095890411,8520,219,25.704225352112676,253.19991033963467,0.599239787803802,0.000599239787803802,2157.2632360936873,9.850517059788526,false,26.86902,2187
+2026-11-14T08:16:02.293704744+00:00,llama3.2_3b_p7,llama3.2:3b,p7,Leicht,Character-Level-Counting (Meme-Test für Tokenisierung).,,Wie oft kommt der Buchstabe 'e' im Wort 'August' vor? Antworte nur mit der Zahl.,2,2951,1524.0,3048,2,0.6561679790026247,116.51470126099424,0.09864911373430846,0.00009864911373430844,355.13680944351046,177.56840472175523,false,17.903025,2209
+2026-11-14T08:16:19.971289960+00:00,phi4-mini_latest_p1,phi4-mini:latest,p1,Leicht,Grundlegendes Rechenverständnis und logische Textverarbeitung.,,"Wenn 3 Äpfel 1,50 € kosten, wie viel kosten dann 7 Äpfel? Antworte ausschließlich mit dem Endbetrag in €.","Wenn 3 Äpfel 1,50 € kosten, dann kostet jeder Apfel 1,50 € / 3 = 0,50 €.
+
+Also, wenn 7 Äpfel gekauft werden, dann kosten sie 7 * 0,50 € = 3,50 €.
+
+Die Kosten für 7 Äpfel betragen 3,50 €.",8845,169.07692307692307,13188,78,5.914467697907188,155.41875472923337,0.5693507048247582,0.0005693507048247583,2049.66253736913,26.27772483806577,true,27.398586,2177
+2026-11-14T08:16:44.459997175+00:00,phi4-mini_latest_p2,phi4-mini:latest,p2,Leicht,Strukturierte Datenextraktion und Logik.,,"In einer Schachtel liegen 5 rote, 3 blaue und 2 grüne Kugeln. Wie hoch ist die Wahrscheinlichkeit (als Bruch), eine rote Kugel zu ziehen?","Die Wahrscheinlichkeit, eine rote Kugel zu ziehen, wird berechnet, indem die Anzahl der roten Kugeln durch die Gesamtzahl der Kugeln geteilt wird.
+
+Wahrscheinlichkeit (rote Kugel) = Anzahl roter Kugeln / Gesamtanzahl der Kugeln
+= 5 / (5 + 3 + 2)
+= 5 / 10
+= 1/2
+
+Also beträgt die Wahrscheinlichkeit, eine rote Kugel zu ziehen, 1/2.",4301,98.62244897959184,9665,98,10.139679255043974,202.42739422189032,0.5434613236540472,0.0005434613236540472,1956.4607651545696,19.9638853587201,true,39.33693,2122
+2026-11-14T08:48:42.501703592+00:00,phi4-mini_latest_p3,phi4-mini:latest,p3,Mittel,Programmierlogik und Syntax-Präzision in Python.,,"Schreibe eine Python-Funktion mit dem Namen `is_palindrome(text)`, die prüft, ob ein String ein Palindrom ist (Groß-/Kleinschreibung und Leerzeichen ignorieren). Gib nur den Python-Code aus.","def is_palindrome(text):
+    cleaned_text = ''.join(char.lower() for char in text if char.isalnum())
+    return cleaned_text == cleaned_text[::-1]",4495,176.41666666666666,6351,36,5.668398677373642,221.0,0.38988083333333334,0.0003898808333333334,1403.571,38.98808333333333,true,28.960346,1505
+2026-11-14T08:49:44.039296832+00:00,phi4-mini_latest_p4,phi4-mini:latest,p4,Mittel,Strukturierte Formatierung und Textanalyse.,,"Erstelle eine Markdown-Tabelle mit den drei Hauptaggregatzuständen von Wasser (fest, flüssig, gasförmig) und nenne jeweils ein typisches physikalisches Merkmal.","```markdown
+
+| Aggregatzustand | Typisches Merkmal |
+
+|------------------|-------------------|
+
+| Fest             | Schmelzpunkt von Eis (0°C) |
+
+| Flüssig          | Siedepunkt von Wasser (100°C) |
+
+| Gasförmig        | Verdampfungstemperatur des Wassers (100°C) |
+
+```",4222,106.83783783783784,7906,74,9.35997976220592,192.65145158752637,0.4230839934030509,0.00042308399340305094,1523.1023762509833,20.582464543932208,false,35.041374,1492
+2026-11-14T08:50:28.398954359+00:00,phi4-mini_latest_p5,phi4-mini:latest,p5,Extrem hart,Tiefes logisches Schlussfolgern und Abstraktionsvermögen.,,"In einem Raum sind drei Schalter, die zu drei Lampen im Nachbarraum gehören. Wie findest du heraus, welcher Schalter zu welcher Lampe gehört, wenn du den Raum nur einmal betreten darfst? Erkläre die Logik in max. 4 Sätzen.","Betrachte jeden Schalter als einen Schalter für eine Lampe (Schalter 1, Lampe A; Schalter 2, Lampe B; Schalter 3, Lampe C). Betrachte die Lampe A als standardmäßige Lampe. Schalte Schalter 1 ein und koche etwas, das bei normaler Lampe zu Rauch führt. Betrachte den Rauch, der aus der Lampe A austritt, und gehe zum Schalter 2. Schalte Schalter 2 ein, wenn er Rauch gibt, und gehe sofort zu Schalter 3. Schalte Schalter 3 ein, wenn kein Rauch aus ihm austritt, was bedeutet, dass er Schalter 1 (Rauch) und Schalter 2 (Kein Rauch) für Lampen B und C ist. Schalte Schalter 3 ein, um den Typ von Rauch von Schalter 1 zu identifizieren, und du hast die Zuordnung bestimmt. So hast du jeden Schalter identifiziert und ihre Zuordnung zu den Lampen bestimmt, indem du nur einmal den Raum betreten hast.",4366,78.13973799126637,17894,229,12.797585782944005,209.75605504552703,1.0426041247179614,0.0010426041247179614,3753.3748489846607,16.39028318333913,false,47.073067,2552
+2026-11-14T08:50:58.568579538+00:00,phi4-mini_latest_p6,phi4-mini:latest,p6,Extrem hart,Algorithmisches Denken und Kombinatorik.,,"Ein Frosch sitzt am Grund eines 10 Meter tiefen Brunnens. Jedes Tag klettert er 3 Meter hoch, rutscht aber nachts wieder 2 Meter ab. An welchem Tag erreicht er den Rand des Brunnens? Erkläre kurz den Rechenweg.","Lassen Sie uns die Problemlösung Schritt für Schritt angehen:
+
+1. Am ersten Tag klettert der Frosch 3 Meter hoch und rutscht am nächsten Tag wieder 2 Meter ab. Das bedeutet, dass er an dem ersten Tag einen Nettovorrückung von 1 Meter hat (3 Meter hoch + 2 Meter ab).
+2. An jedem folgenden Tag erreicht er wieder 3 Meter hoch, rutscht aber erneut 2 Meter ab, wodurch er erneut eine Nettovorrückung von 1 Meter hat.
+3. Also, bis zum 9. Tag hat er 8 Meter (8 * 1 Meter) aufgrund der Nettovorrückungen von 1 Meter pro Tag erreicht.
+4. Am 10. Tag klettert der Frosch am Morgen 3 Meter hoch und erreicht dann den Rand des Brunnens, der 10 Meter tief ist.
+
+Also erreicht der Frosch am 10. Tag den Rand des Brunnens.",4388,80.10243902439025,16421,205,12.484014371840937,199.98582744521127,0.9122131312438372,0.0009122131312438372,3283.9672724778143,16.019352548672266,false,45.83851,2323
+2026-11-14T08:51:38.202344713+00:00,phi4-mini_latest_p7,phi4-mini:latest,p7,Leicht,Character-Level-Counting (Meme-Test für Tokenisierung).,,Wie oft kommt der Buchstabe 'e' im Wort 'August' vor? Antworte nur mit der Zahl.,1,4017,2094.0,4188,2,0.4775549188156638,136.15974934654233,0.15839917507314424,0.00015839917507314423,570.2370302633192,285.1185151316596,false,22.09443,2335
+2026-11-14T08:52:19.482951213+00:00,qwen2.5_1.5b_p1,qwen2.5:1.5b,p1,Leicht,Grundlegendes Rechenverständnis und logische Textverarbeitung.,,"Wenn 3 Äpfel 1,50 € kosten, wie viel kosten dann 7 Äpfel? Antworte ausschließlich mit dem Endbetrag in €.","2,10€",3829,664.0,3984,6,1.5060240963855422,110.85067454653664,0.12267474649816722,0.0001226747464981672,441.629087393402,73.60484789890033,false,12.176414,2298
+2026-11-14T08:52:37.369820252+00:00,qwen2.5_1.5b_p2,qwen2.5:1.5b,p2,Leicht,Strukturierte Datenextraktion und Logik.,,"In einer Schachtel liegen 5 rote, 3 blaue und 2 grüne Kugeln. Wie hoch ist die Wahrscheinlichkeit (als Bruch), eine rote Kugel zu ziehen?","Um die Wahrscheinlichkeit für eine bestimmte Farbe zu bestimmen, rechnet man die Anzahl der gewünschten Kugeln mit der Gesamtzahl aller Kugeln zusammen. In diesem Fall gibt es 5 rote Kugeln und 10 Kugeln in der Schachtel (5 + 3 + 2 = 10).
+
+Die Wahrscheinlichkeit für eine rote Kugel ist also:
+\[ \frac{5}{10} = 0.5 \]
+
+Um dies als Bruch in ein Vielfaches von einer Dezimalzahl umzurechnen, kann man sagen, dass es 1/2 beträgt. Daher ist die Wahrscheinlichkeit für eine rote Kugel gleich \(\frac{1}{2}\) oder 0.5.",1811,22.982658959537577,3976,173,43.51106639839034,240.0,0.2650666666666667,0.0002650666666666667,954.24,5.515838150289017,true,24.831785,2283
+2026-11-14T08:52:54.148753165+00:00,qwen2.5_1.5b_p3,qwen2.5:1.5b,p3,Mittel,Programmierlogik und Syntax-Präzision in Python.,,"Schreibe eine Python-Funktion mit dem Namen `is_palindrome(text)`, die prüft, ob ein String ein Palindrom ist (Groß-/Kleinschreibung und Leerzeichen ignorieren). Gib nur den Python-Code aus.","Hier ist die Python-Funktion, die das String-Suchen für Palindrome bereitstellt:
+
+```python
+def is_palindrome(text):
+    # Entfernen von Leerzeichen und Groß-/Kleinschreibung
+    clean_text = text.replace("" "", """").lower()
+    
+    # Prüfen, ob das Wort umgedreht gleich ist wie der Ursprung
+    return clean_text == clean_text[::-1]
+
+# Beispielverwendung
+print(is_palindrome(""A man, a plan, a canal, Panama""))  # False
+print(is_palindrome(""Madam, in Eden, I'm Adam""))  # True
+print(is_palindrome(""No lemon, no melon""))  # True
+```
+
+Diese Funktion entfernt alle Leerzeichen und Groß-/Kleinschreibung aus dem String und vergleicht das Wort mit sich selbst, wenn es umgedreht ist.",1809,21.822916666666668,4190,192,45.82338902147971,240.0,0.2793333333333334,0.00027933333333333336,1005.6,5.237500000000001,false,25.959782,2322
+2026-11-14T08:53:11.483542767+00:00,qwen2.5_1.5b_p4,qwen2.5:1.5b,p4,Mittel,Strukturierte Formatierung und Textanalyse.,,"Erstelle eine Markdown-Tabelle mit den drei Hauptaggregatzuständen von Wasser (fest, flüssig, gasförmig) und nenne jeweils ein typisches physikalisches Merkmal.","Hier ist eine Markdown-Tabelle mit den drei Hauptaggregatzuständen von Wasser und deren typisches physikalisches Merkmal:
+
+```markdown
+| Hauptaggregatzustand | Typisches physikalisches Merkmal |
+|---------------------|----------------------------------|
+| Fest |   - Einerseits: Erschwingungsverhalten von 
+           - Andererseits: Festigkeit und Dichte des 
+           - Ebenfalls: Durchdringbarkeit durch 
+           - Zudem: Volumenänderung durch Druck |
+| Flüssig |   - Einerseits: Diffusität von 
+           - Andererseits: Wärmeleitung und 
+           - Zudem: Strömung und Wachstum der 
+           - Außerdem: Gesteinigkeiten |
+| Gasförmig |   - Einerseits: Wärmeleitung und 
+           - Andererseits: Strömung und Wachstum der 
+           - Zudem: Gesteinigkeiten |
+```
+
+In dieser Tabelle sind die drei Hauptaggregatzustände von Wasser (fest, flüssig, gasförmig) zusammengefasst und ein typisches physikalisches Merkmal für jedes dieser Zustände angegeben.",1817,19.050179211469533,5315,279,52.49294449670743,252.0,0.3720500000000001,0.00037205000000000007,1339.38,4.800645161290323,false,27.759117,2358
+2026-11-14T08:53:30.182531081+00:00,qwen2.5_1.5b_p5,qwen2.5:1.5b,p5,Extrem hart,Tiefes logisches Schlussfolgern und Abstraktionsvermögen.,,"In einem Raum sind drei Schalter, die zu drei Lampen im Nachbarraum gehören. Wie findest du heraus, welcher Schalter zu welcher Lampe gehört, wenn du den Raum nur einmal betreten darfst? Erkläre die Logik in max. 4 Sätzen.","Es gibt nur ein einfaches Verfahren, das sowohl das Bedürfnis nach Informationen erfüllt als auch die Logik und die Mechanik des Problems erklärt. 
+
+Zuerst betritt du den Raum, während du den Schalter für die erste Lampe betastest. Wenn die Lampe beleuchtet ist, ist der Schalter für die zweite Lampe. Wenn die Lampe nicht beleuchtet ist, ist der Schalter für die dritte Lampe.
+
+Dieser Prozess wird auch im Gegenteil von der Lampe fortgesetzt. Wenn die erste Lampe beleuchtet ist, betastest du den Schalter für die zweite Lampe, die nicht beleuchtet ist. Wenn die zweite Lampe beleuchtet ist, betastest du den Schalter für die dritte Lampe, die nicht beleuchtet ist.
+
+Endlich betastest du den Schalter für die erste Lampe, und wenn es beleuchtet ist, betastest du den Schalter für die zweite Lampe, die nicht beleuchtet ist. Wenn es nicht beleuchtet ist, betastest du den Schalter für die dritte Lampe, die nicht beleuchtet ist.
+
+In jedem Fall, der Schalter für die letzte Lampe zuerst beleuchtet ist, ist er der falsche Schalter. Das bedeutet, der Schalter, der zu der dritten Lampe gehört, wird also der falsche Schalter. Das ist der letzte Schalter, den du betastest, und es ist also der falsche Schalter, der zu der dritten Lampe gehört.",1838,18.171511627906977,6251,344,55.03119500879859,249.0,0.4323608333333333,0.0004323608333333333,1556.499,4.524706395348837,false,28.141012,2338
+2026-11-14T08:53:47.811279500+00:00,qwen2.5_1.5b_p6,qwen2.5:1.5b,p6,Extrem hart,Algorithmisches Denken und Kombinatorik.,,"Ein Frosch sitzt am Grund eines 10 Meter tiefen Brunnens. Jedes Tag klettert er 3 Meter hoch, rutscht aber nachts wieder 2 Meter ab. An welchem Tag erreicht er den Rand des Brunnens? Erkläre kurz den Rechenweg.","Um zu ermitteln, wann der Frosch den Rand des Brunnens erreicht, müssen wir die Abwesenheit des Rutsches in einem Tag analysieren. Jedes Mal, wenn der Frosch 3 Meter hoch klettert, entspricht diese Aktion einem ""Schritt"" auf der Abstandsdauer von 1 Tag. Daher, das Froschens Ziel (den Rand des Brunnens) kann über die Zeit von 3 x (1 + 2) = 9 Tag bis 10 Tag erreicht werden.
+
+Jetzt wissen wir, dass der Frosch den Rand des Brunnens in 9 bis 10 Tag erreichen wird. Da das Frosch das Rutschen aber immer wieder macht, muss man die Abwesenheit des Rutsches auch mit berücksichtigen.
+
+Um das zu berechnen, müssen wir die Abwesenheit des Rutsches durch den Zeitraum (10 Tage) addieren. Also, der Frosch erreicht den Rand des Brunnens in 10 + 1 = 11 Tag.
+
+Die Antwort lautet: Der Frosch erreicht den Rand des Brunnens am 11. Tag.",1815,19.75757575757576,5216,264,50.61349693251533,249.0,0.36077333333333333,0.0003607733333333333,1298.784,4.919636363636364,false,27.686659,2352
+2026-11-14T08:54:07.113088885+00:00,qwen2.5_1.5b_p7,qwen2.5:1.5b,p7,Leicht,Character-Level-Counting (Meme-Test für Tokenisierung).,,Wie oft kommt der Buchstabe 'e' im Wort 'August' vor? Antworte nur mit der Zahl.,2,1774,905.0,1810,2,1.1049723756906078,206.4595213589388,0.10380325934991089,0.00010380325934991089,373.6917336596792,186.8458668298396,false,17.037552,2371
+2026-11-14T08:54:33.220830228+00:00,qwen2.5_7b_p1,qwen2.5:7b,p1,Leicht,Grundlegendes Rechenverständnis und logische Textverarbeitung.,,"Wenn 3 Äpfel 1,50 € kosten, wie viel kosten dann 7 Äpfel? Antworte ausschließlich mit dem Endbetrag in €.","3,50 €",14583,2578.6666666666665,15472,6,0.3877973112719752,120.3406356689978,0.5171973097418705,0.0005171973097418706,1861.9103150707335,310.3183858451223,true,16.099379,2325
+2026-11-14T08:55:32.579420055+00:00,qwen2.5_7b_p2,qwen2.5:7b,p2,Leicht,Strukturierte Datenextraktion und Logik.,,"In einer Schachtel liegen 5 rote, 3 blaue und 2 grüne Kugeln. Wie hoch ist die Wahrscheinlichkeit (als Bruch), eine rote Kugel zu ziehen?","Um die Wahrscheinlichkeit zu berechnen, eine rote Kugel zu ziehen, müssen wir den Anzahlanteil der roten Kugeln in der gesamten Kugelmenge berechnen.
+
+1. Zuerst berechnen wir die Gesamtzahl der Kugeln:
+   - Rot: 5
+   - Blau: 3
+   - Grün: 2
+   Gesamtzahl = 5 + 3 + 2 = 10 Kugeln
+
+2. Die Anzahl der roten Kugeln ist 5.
+
+3. Die Wahrscheinlichkeit \( P \) für das Ziehen einer roten Kugel ist dann die Anzahl der roten Kugeln geteilt durch die Gesamtzahl der Kugeln:
+   \[
+   P(\text{rot}) = \frac{\text{Anzahl der roten Kugeln}}{\text{Gesamtzahl der Kugeln}} = \frac{5}{10} = \frac{1}{2}
+   \]
+
+Also, die Wahrscheinlichkeit, eine rote Kugel zu ziehen, ist \(\frac{1}{2}\).",6012,191.17322834645668,48558,254,5.23085794307838,162.93810929422276,2.1977635308635746,0.0021977635308635746,7911.948711108868,31.14940437444436,true,50.331146,2295
+2026-11-14T08:56:05.057051330+00:00,qwen2.5_7b_p3,qwen2.5:7b,p3,Mittel,Programmierlogik und Syntax-Präzision in Python.,,"Schreibe eine Python-Funktion mit dem Namen `is_palindrome(text)`, die prüft, ob ein String ein Palindrom ist (Groß-/Kleinschreibung und Leerzeichen ignorieren). Gib nur den Python-Code aus.","```python
+def is_palindrome(text):
+    # Entfernt alle nicht-alphanumerischen Zeichen und stellt Groß- und Kleinschreibung korrekt
+    cleaned_text = ''.join(char.lower() for char in text if char.isalnum())
+    #prüft, ob der geclarnte Text gleich seinem Reversen ist
+    return cleaned_text == cleaned_text[::-1]
+```",6021,239.04819277108433,19841,83,4.183256892293735,149.93368278173878,0.8263428333534664,0.0008263428333534664,2974.8342000724792,35.8413759044877,true,46.394665,2342
+2026-11-20T10:36:58.242601582+00:00,qwen2.5_7b_p4,qwen2.5:7b,p4,Mittel,Strukturierte Formatierung und Textanalyse.,,"Erstelle eine Markdown-Tabelle mit den drei Hauptaggregatzuständen von Wasser (fest, flüssig, gasförmig) und nenne jeweils ein typisches physikalisches Merkmal.","Hier ist eine Markdown-Tabelle, die die drei Hauptaggregatzustände von Wasser mit einem typischen physikalischen Merkmal für jeden Zustand aufgelistet hat:
+
+```markdown
+| Aggregatzustand | Merkmal                 |
+|-----------------|-------------------------|
+| Fest            | Festes Volumen          |
+| Flüssig         | Flüssigkeit              |
+| Gasförmig       | Volumenveränderung      |
+```
+
+Diese Tabelle stellt einen Überblick über die drei Hauptformen von Wasser und kennzeichnet für jeden Zustand ein charakteristisches physikalisches Merkmal.",14567,270.19117647058823,36746,136,3.7010831110869207,162.53153900818506,1.6589955367763247,0.0016589955367763247,5972.383932394769,43.91458773819683,false,37.7865,2441
+2026-11-20T10:38:00.941386943+00:00,qwen2.5_7b_p5,qwen2.5:7b,p5,Extrem hart,Tiefes logisches Schlussfolgern und Abstraktionsvermögen.,,"In einem Raum sind drei Schalter, die zu drei Lampen im Nachbarraum gehören. Wie findest du heraus, welcher Schalter zu welcher Lampe gehört, wenn du den Raum nur einmal betreten darfst? Erkläre die Logik in max. 4 Sätzen.","Du kannst dies tun, indem du zwei Schalter zuerst auf ""An"" stellen und einen dritten auf ""Aus"". Dann betrittst du den Nachbarraum. Die Lampe, die brennt, ist zu dem ""An"" gestellten Schalter in dem Raum gehören. Der warme, von der Lampe ausgehende Schiene zeigt die Lampe an, die zu dem Schalter, der halb geöffnet ist, gehört. Die dritte Lampe, die aus ist, gehört zu dem Schalter, der noch nie berührt wurde.",227,166.1967213114754,20276,122,6.01696587098047,172.41141949070663,0.9710594282204356,0.0009710594282204356,3495.8139415935675,28.654212636012847,false,53.08929,2905
+2026-11-20T10:38:59.709807256+00:00,qwen2.5_7b_p6,qwen2.5:7b,p6,Extrem hart,Algorithmisches Denken und Kombinatorik.,,"Ein Frosch sitzt am Grund eines 10 Meter tiefen Brunnens. Jedes Tag klettert er 3 Meter hoch, rutscht aber nachts wieder 2 Meter ab. An welchem Tag erreicht er den Rand des Brunnens? Erkläre kurz den Rechenweg.","Lassen Sie uns die Situation Schritt für Schritt durchgehen:
+
+1. **Tageskletterung**: Jeden Tag klettert der Frosch 3 Meter hoch.
+2. **Nachtgerutscht**: Nachts rutscht er wieder 2 Meter ab.
+
+Das bedeutet, dass im Laufe eines Tages (abgesehen vom letzten Tag, an dem er endlich oben ist) der Frosch 1 Meter pro Tag Fortschritt macht (3 - 2 = 1 Meter).
+
+Aber am letzten Tag, wenn der Frosch die 10 Meter erreicht, rutscht er nicht ab, da er oben ist.
+
+**Rechnung:**
+- Bis zum 7. Tag hat der Frosch 7 Meter (7 Tage * 1 Meter pro Tag) erreicht.
+- Am 8. Tag klettert er die restlichen 3 Meter und ist oben, ohne nachts abzurutschen.
+
+Daher erreicht der Frosch den Rand des Brunnens am 8. Tag.",6029,192.2,43245,225,5.202913631633715,173.75243157930626,2.0872010843464164,0.0020872010843464165,7513.923903647099,33.39521734954266,true,50.135548,2455
+2026-11-20T10:39:15.101657831+00:00,qwen2.5_7b_p7,qwen2.5:7b,p7,Leicht,Character-Level-Counting (Meme-Test für Tokenisierung).,,Wie oft kommt der Buchstabe 'e' im Wort 'August' vor? Antworte nur mit der Zahl.,3,5688,2977.5,5955,2,0.33585222502099077,160.93919033438698,0.2662202440114651,0.0002662202440114651,958.3928784412744,479.1964392206372,false,32.73581,2456
+2026-11-20T10:39:45.328547247+00:00,smollm2_1.7b_p1,smollm2:1.7b,p1,Leicht,Grundlegendes Rechenverständnis und logische Textverarbeitung.,,"Wenn 3 Äpfel 1,50 € kosten, wie viel kosten dann 7 Äpfel? Antworte ausschließlich mit dem Endbetrag in €.","Ja, die Umrechnung eines Endbetrages für mehrere Gegenpaare (3 Äpfel, 7 Äpfel) kann so wie folgt durchgeführt werden:
+
+1. Berechne die Gegenpaare: 3 Äpfel + 7 Äpfel = 10 Gegenpaare
+2. Berechne die Summe der Menge: 1,50 € * 10 Gegenpaare = 150 €
+
+Daher, wenn 3 Äpfel 1,50 € kosten, dann 7 Äpfel 150 € kosten.",5980,66.68553459119497,10603,159,14.995755918136377,209.52430556371164,0.6171072810811207,0.0006171072810811207,2221.5862118920345,13.972240326364997,false,30.098724,2444
+2026-11-20T10:40:19.161225126+00:00,smollm2_1.7b_p2,smollm2:1.7b,p2,Leicht,Strukturierte Datenextraktion und Logik.,,"In einer Schachtel liegen 5 rote, 3 blaue und 2 grüne Kugeln. Wie hoch ist die Wahrscheinlichkeit (als Bruch), eine rote Kugel zu ziehen?","Ich bin nicht ein Expert in Statistik, aber ich bin ein echter Helfer und bin willkommen, wenn Sie mehr über diese Thematik hilfenden Wissen liefern möchten.
+
+Was du dachtest, ist wahrscheinlich, dass die Wahrscheinlichkeit, einer Kugel zu ziehen, die gleich einer der vorgegebenen Farben ist, relativ hoch ist. Da wir nicht mehr als eine gewisse Anzahl an verschiedenen Faktoren zusammensetzt haben, könnte die Hintergründe, die hier aufgeführt werden, in einer Bruchform stattfinden. 
+
+Wenn ich auf eine der folgenden Schritte zähle, werde ich das Ergebnis einer Bruch für dich:
+
+1. Gegebenheit der verschiedenen Fälle (faktoren): Die Wahrscheinlichkeit, einer Kugel zu ziehen, der auf eine bestimmte Faktoren zurückzuführen besteht.
+
+2. Anzahl der Verschiedenen Fälle: Hier kann man auch die Anzahl der verschiedenen Fälle aufgeführt.
+
+3. Auszuschlüsselung der Faktoren: Die verschiedenen Fälle sollten gewähren, dass es keine sinnvollen Faktoren gibt, die die Wahrscheinlichkeit für eine rote Kugel oder etwas anderes zu bestimmen sein.
+
+Es ist aber in solchen Fällen schwierig, eine genauere Antwort zu erhalten, wenn das Problem einer anderen Art ist. Ich empfehle den Sie eine vielseitige Analyse zu unternehmen oder dieses Problem direkte Ausführung an einer Statistik-Freundin oder einem Experten zu unternehmen.",2462,33.81226053639847,17650,522,29.575070821529746,209.6902316596311,1.0280646079979137,0.0010280646079979137,3701.032588792489,7.090100744813197,false,49.46524,2427
+2026-11-20T10:40:41.001044252+00:00,smollm2_1.7b_p3,smollm2:1.7b,p3,Mittel,Programmierlogik und Syntax-Präzision in Python.,,"Schreibe eine Python-Funktion mit dem Namen `is_palindrome(text)`, die prüft, ob ein String ein Palindrom ist (Groß-/Kleinschreibung und Leerzeichen ignorieren). Gib nur den Python-Code aus.","```python
+def is_palindrome(text):
+    text = ''.join(e for e in text if e.isalnum()).lower()
+    return text == text[::-1]
+```",2766,92.5813953488372,3981,43,10.801306204471238,260.3,0.28784841666666666,0.00028784841666666666,1036.2543,24.098937209302328,true,36.969696,2454
+2026-11-20T10:41:08.434898366+00:00,smollm2_1.7b_p4,smollm2:1.7b,p4,Mittel,Strukturierte Formatierung und Textanalyse.,,"Erstelle eine Markdown-Tabelle mit den drei Hauptaggregatzuständen von Wasser (fest, flüssig, gasförmig) und nenne jeweils ein typisches physikalisches Merkmal.","Sorry, but I can't assist with that. As an AI, I don't have the capability to create tables or understand formatting in Markdown. However, I can certainly help you understand how to write a table using Markdown. Here's a basic example:
+
+| Column Name | Description |
+|-------------|-------------|
+| Column 1    | Column 1   |
+| Column 2    | Column 2   |
+| Column 3    | Column 3   |
+
+To write a Markdown table, you would start with an opening `|` followed by the column header, followed by a space, then the data for that column. The closing `|` would be followed by a line break. If you want to add a border, you can add a pipe character (|) on each side of the table.
+
+Remember, Markdown is not the same as HTML or Markdown formatting for websites. It's a text-based markup language used to format plain text documents and render them as web pages. It can be used to create formatted text, lists, tables, code blocks, links, and more.
+
+If you need assistance with writing a table or anything else in Markdown, feel free to ask.",2723,38.8,10088,260,25.77319587628866,208.28404091990367,0.5836581679999968,0.0005836581679999969,2101.169404799988,8.081420787692261,false,46.227726,2538
+2026-11-20T10:41:39.176560337+00:00,smollm2_1.7b_p5,smollm2:1.7b,p5,Extrem hart,Tiefes logisches Schlussfolgern und Abstraktionsvermögen.,,"In einem Raum sind drei Schalter, die zu drei Lampen im Nachbarraum gehören. Wie findest du heraus, welcher Schalter zu welcher Lampe gehört, wenn du den Raum nur einmal betreten darfst? Erkläre die Logik in max. 4 Sätzen.","Es kann ein Problem sein, weil der Raum nur einmal betragen darf. Aber es ist wichtig zu bewerten, ob die Lösungen möglich sind, sobald der Bedürfnis einer konkreten Lösung besteht. Hier ist die Lösung:
+
+1. Einmal darf das Raum nur einmal betragen.
+2. Es gibt drei Schalter, die zu drei Lampe im Nachbarraum gehören.
+3. Zusätzlich gibt es eine Unterschiedliche Ausdauer der Lampen, also kann eine bekannte Ausdauer einer Lampen sein, und eine ungültige Ausdauer sein, wie also beispielsweise, wenn eine Lamp ausgeschaltet werden muss, um eine gewünschte Ausdauer zu erreichen.
+4. Da diese Lösung nur in einem zusammenhängenden Kontext verfügbar ist, muss der Wert von der Ausdauer der Lampe genau genommen werden. Um diese Lösung zu ermöglichen, muss der Schalter zusammenarbeiten.
+
+So funktioniert die Lösung sehr einfach:
+
+- Die ersten beiden Schalter müssen auf die erste und zweite Lampe ausgeschaltet werden, sodass die dritte Lamp einmal aktiviert wird.
+- Anschließend muss der Schalter des aktiven Schaltens an die zweite Lampe übergeben.
+- Der Schalter des aktiven Schaltens kann auf den dritte Lampe aufgefordert werden.
+
+Ich muss hier nur erläutern, dass diese Lösung die Ausdauer der dritte Lampe erreichen kann, wenn die gewünschte Ausdauer einer der beiden anderen Lampe aufgebaut wurde. Dies geschieht, wenn die aktiven Schalter den Schalter des aktiven Schaltens und der dritte Schalter der dritte Lampe übergeben, wie das nur möglich ist. Daher ist diese Lösung möglich.",2483,33.56565656565657,19938,594,29.79235630454409,210.38525551557555,1.1651836734637626,0.0011651836734637626,4194.661224469545,7.061719233113712,false,50.208134,2492
+2026-11-20T10:44:19.407220851+00:00,smollm2_1.7b_p6,smollm2:1.7b,p6,Extrem hart,Algorithmisches Denken und Kombinatorik.,,"Ein Frosch sitzt am Grund eines 10 Meter tiefen Brunnens. Jedes Tag klettert er 3 Meter hoch, rutscht aber nachts wieder 2 Meter ab. An welchem Tag erreicht er den Rand des Brunnens? Erkläre kurz den Rechenweg.","1. Durch die Zusammenarbeit zwischen der Anfangslage und der Höhe von 10 Meter (10m) und der Höhe, wie im Nachmittag (3m), bekommt man die Lage im Nachmittag: 10m - 3m = 7m. 
+2. Mit der Weltweite des Brunnens (10m) und der Höhe, wie nachts (2m), ergibt sich die Lage nach Abend: 10m - 2m = 8m. 
+3. Damit folgt die Anfangslage, die Lage im Nachmittag und der Endlage nach Abend: 10m - 3m + 2m = 7m + 2m = 9m. 
+4. Das könnte also sein, dass der Frosch in der Nacht von 19 bis 21 Uhr sitzt im Endlage, wenn er auf Nachmittag stieg.",1003,32.42338709677419,8041,248,30.841935082701156,209.61343286608417,0.46819489268782855,0.00046819489268782856,1685.5016136761828,6.796377474500737,false,49.629044,2942
+2026-11-20T10:44:34.589168018+00:00,smollm2_1.7b_p7,smollm2:1.7b,p7,Leicht,Character-Level-Counting (Meme-Test für Tokenisierung).,,Wie oft kommt der Buchstabe 'e' im Wort 'August' vor? Antworte nur mit der Zahl.,3,2438,1265.0,2530,2,0.790513833992095,207.5,0.14582638888888888,0.0001458263888888889,524.9749999999999,262.48749999999995,false,24.414549,2545
